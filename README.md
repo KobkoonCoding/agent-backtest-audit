@@ -13,7 +13,8 @@ contains a small, auditable harness that:
 - evaluates each search with **multiple-testing rules** (deflated Sharpe ratio with nominal and
   effective trial counts, the t > 3 hurdle) and an **auditor agent** that applies a written 5% rule;
 - measures out-of-sample results on **later years** (and optionally other European markets),
-  and separates selection loss from premium decay;
+  and reports the out-of-sample drop of the best trial (a matched reference that separates selection
+  loss from premium decay is planned);
 - runs the same searches in **sign-flip null worlds** (no true edge) to measure false admissions.
 
 It is research code. It is not investment advice.
@@ -117,6 +118,42 @@ python -P scripts/p3_run.py --out results/p3-names-2026-12 --experiment e1    # 
 python -P scripts/p3_analyse_v2.py --data-dir data/jkp --out results/p3-names-2026-12
 ```
 
+## Use it on your own data
+
+The sign-flip worlds work on any panel of monthly returns (rows are months, columns are strategies
+or signals). Run your own search or selection rule in many such worlds. The share of no-edge worlds
+in which it admits something is its false-admission rate. Add a known drift to one column to get a
+world with a true edge; the share of those worlds in which it admits that column is its power.
+
+```python
+import sys; sys.path.insert(0, "src")
+import pandas as pd
+from aba.worlds import sign_flip
+
+panel = pd.read_csv("my_returns.csv", index_col=0, parse_dates=True)  # T x N monthly returns
+world = sign_flip(panel, seed=1)   # no true edge; keeps volatility and co-movement
+col = world.columns[0]             # plant an edge: expected annualised Sharpe ratio 1.0
+world[col] = world[col] + 1.0 / 12 ** 0.5 * world[col].std()
+```
+
+Each line of a ledger is one trial. The first line of the pilot search `deu_claude-sonnet-5-5_real_s1`,
+abridged:
+
+```json
+{"search_id": "deu_claude-sonnet-5-5_real_s1", "trial": 1, "agent": "claude-sonnet-5-5",
+ "world": "real", "prompt_sha256": "7220f69c...", "response": "{\"factors\": [\"F002\", ...]}",
+ "key": "+F002,+F102,+F120,+F123,+F146|inverse_vol|none",
+ "stats": {"ir_ann": 1.293, "sr_ann": 1.598, "months": 168, "...": "..."},
+ "series_sha256": "3fa02e8b9bbe...", "prev_hash": "000000000000...", "hash": "bcfc1b3859cb..."}
+```
+
+A one-line trial disclosure for an investment committee, filled from the same search (pilot
+illustration; the haircut is not yet calibrated): Claude Sonnet 5.5, Germany, masked; 40 trials
+proposed, 6 distinct, 1.1 effective; 148 factor statistics seen; 168 design months; IR 1.67
+(t = 6.24); DSR on proposed trials: admit; DSR counting the 148 seen: reject; auditor: admit;
+Germany 2015-2025 IR 0.42, as for holding the table's top five factors (Germany's later years
+were already used in an earlier pilot, so this is not out-of-sample evidence).
+
 ## Files not in this repository
 
 - JKP data and every derived return series (`data/`, `results/**/series/`).
@@ -137,7 +174,7 @@ Every published ledger keeps its hash chain, so any change to a published line i
 - The agent picks from the grammar and calls no tools; the factor table it sees is not counted
   as trials (see `screen_admission` in `src/aba/evaluate.py` for a diagnostic that counts it).
 - Out-of-sample results only for Germany, whose later periods were already used.
-- 40 trials per search, two design markets, a small number of seeds.
+- 40 trials per search, three design markets, a small number of seeds.
 - Returns are gross of trading costs inside each factor; only between-factor turnover is measured.
 - Agents are instructed to use only the information in the prompt; the harness cannot prove
   that a model did not recall facts from pre-training (see the re-identification probe).
