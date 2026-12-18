@@ -1,4 +1,4 @@
-"""Run the Paper 3 CLI calls (E1 name-only priors, E3 recall) and log every attempt.
+"""Run the factor-names CLI calls (E1 name-only priors, E3 recall) and log every attempt.
 
 Usage:
   python -P scripts/p3_run.py --out results/p3-names-2026-12 --experiment smoke

@@ -1,4 +1,4 @@
-"""Paper 2 figures (PDF) from the result JSON files.
+"""Masking-study figures (PDF) from the result JSON files.
 
 Figure 1: memory-only attack (E1) against chance and baselines.
 Figure 2: date attacks on panel items under each mask, with chance rates.

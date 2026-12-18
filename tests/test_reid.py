@@ -1,4 +1,4 @@
-"""Tests for the re-identification module (Paper 2): sampling, masks, parsing, attacks, scoring."""
+"""Tests for the re-identification module (masking study): sampling, masks, parsing, attacks, scoring."""
 from __future__ import annotations
 
 import sys

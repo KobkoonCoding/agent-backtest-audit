@@ -1,4 +1,4 @@
-"""Tests for the Fama-French parser and the recall-accuracy statistics (Paper 2, v3)."""
+"""Tests for the Fama-French parser and the recall-accuracy statistics (masking study)."""
 from __future__ import annotations
 
 import math

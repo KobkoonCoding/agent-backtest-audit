@@ -1,4 +1,4 @@
-"""Paper 2 (v3): the E2 recalled series checked against the published Fama-French series, and the
+"""Masking study: the E2 recalled series checked against the published Fama-French series, and the
 E2 dating attack rerun with the published series in place of the recalled ones (an upper bound).
 
 The Fama-French CSV files are untrusted input, read only through aba.famafrench, and are not

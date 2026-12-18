@@ -1,4 +1,4 @@
-"""Paper 3 v2: power, multiple-testing, benchmark and recall-control statistics."""
+"""Factor-names study: power, multiple-testing, benchmark and recall-control statistics."""
 from __future__ import annotations
 
 import sys

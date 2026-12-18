@@ -1,4 +1,4 @@
-"""Figures for Paper 3 from the files p3_analyse.py writes.
+"""Figures for the factor-names study from the files p3_analyse.py writes.
 
 Usage: python -P scripts/p3_figures.py --out results/p3-names-2026-12
 """

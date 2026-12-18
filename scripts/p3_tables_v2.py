@@ -1,4 +1,4 @@
-"""Markdown tables and the prompt appendix for Paper 3 v2, from analysis.json and analysis_v2.json."""
+"""Markdown tables and the prompt appendix for the factor-names study, from analysis.json and analysis_v2.json."""
 from __future__ import annotations
 
 from pathlib import Path

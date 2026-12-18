@@ -1,4 +1,4 @@
-"""Published Fama-French series and the accuracy of recalled values (Paper 2, v3).
+"""Published Fama-French series and the accuracy of recalled values (masking study).
 
 The Kenneth R. French Data Library CSV files are untrusted input. The parser reads them as text,
 keeps only the first monthly section, and rejects any row it does not expect. The files are not

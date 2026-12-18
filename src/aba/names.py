@@ -1,4 +1,4 @@
-"""Paper 3: what factor names tell a language model (priors, recall, look-ahead).
+"""Factor-names study: what factor names tell a language model (priors, recall, look-ahead).
 
 Models see a factor's JKP name and one-line definition, never returns. Their answers are scored
 against realised European factor returns from the open periods only (see aba.data).
@@ -374,7 +374,7 @@ def pearson_one_sided(x: pd.Series, y: pd.Series) -> tuple[float, float, int]:
     return float(res.statistic), float(res.pvalue), len(p)
 
 
-# ---------- v2: power, benchmarks and recall controls ----------
+# ---------- Power, benchmarks and recall controls ----------
 
 def mde_shift(null, alpha: float = 0.05, power: float = 0.8) -> float:
     """Smallest true difference the one-sided test detects with the given power, assuming the statistic

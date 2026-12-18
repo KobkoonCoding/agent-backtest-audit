@@ -1,4 +1,4 @@
-"""Sample the Paper 2 items (metadata only; return values are rebuilt from the data when needed).
+"""Sample the masking-study items (metadata only; return values are rebuilt from the data when needed).
 
 Usage: python -P scripts/p2_items.py --data-dir <jkp dir> --out results/p2-masking-2026-12
 """

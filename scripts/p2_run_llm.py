@@ -1,4 +1,4 @@
-"""Run the Paper 2 LLM calls (E1, E1 at high effort, E4 reruns of E1, E2 recall) with a ledger.
+"""Run the masking-study LLM calls (E1, E1 at high effort, E4 reruns of E1, E2 recall) with a ledger.
 
 Every CLI call is one hash-chained ledger row. Reruns skip tasks that already have a valid answer
 and tasks that used all their attempts, so the script can be restarted at any point.

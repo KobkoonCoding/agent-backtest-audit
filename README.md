@@ -16,7 +16,7 @@ contains a small, auditable harness that:
   and separates selection loss from premium decay;
 - runs the same searches in **sign-flip null worlds** (no true edge) to measure false admissions.
 
-It is pilot code for a research proposal. It is not investment advice.
+It is research code. It is not investment advice.
 
 ## Data
 

@@ -1,4 +1,4 @@
-"""Paper 3: prompt construction, reply parsing, realised targets and scores."""
+"""Factor-names study: prompt construction, reply parsing, realised targets and scores."""
 from __future__ import annotations
 
 import sys

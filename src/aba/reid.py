@@ -1,4 +1,4 @@
-"""Re-identification of masked factor-return items (Paper 2: "Is Masking Enough?").
+"""Re-identification of masked factor-return items (masking study).
 
 An item is a window of 60 monthly long-short factor returns from the open periods of the JKP
 panels: one factor (single) or ten factors (panel). Masks D0-D3 transform an item before an
@@ -27,7 +27,7 @@ N_SINGLE = 30
 N_PANEL = 10
 SEED = 20261218
 MARKETS = ("deu", "fra", "gbr")
-# Open periods (Paper 1 keeps the later French/UK periods and all other markets as holdouts).
+# Open periods (the pilot keeps the later French/UK periods and all other markets as holdouts).
 OPEN = {"deu": ("1995-01", "2025-12"), "fra": ("1995-01", "2009-12"), "gbr": ("1995-01", "2009-12")}
 LINK_RANGE = ("1995-01", "2009-12")
 KEY_FACTORS = ("be_me", "ret_12_1", "market_equity", "ivol_capm_252d")

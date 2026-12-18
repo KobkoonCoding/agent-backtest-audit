@@ -1,4 +1,4 @@
-"""Check the Paper 2 ledger: hash chain, rebuilt prompt hashes, and re-parsed answers.
+"""Check the masking-study ledger: hash chain, rebuilt prompt hashes, and re-parsed answers.
 
 Usage: python -P scripts/p2_verify.py --data-dir <jkp dir> --out results/p2-masking-2026-12
 """

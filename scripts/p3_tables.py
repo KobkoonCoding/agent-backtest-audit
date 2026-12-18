@@ -1,4 +1,4 @@
-"""Markdown tables and the prompt appendix for Paper 3, generated from analysis.json (see p3_analyse.py)."""
+"""Markdown tables and the prompt appendix for the factor-names study, generated from analysis.json (see p3_analyse.py)."""
 from __future__ import annotations
 
 import textwrap

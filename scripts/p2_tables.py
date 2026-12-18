@@ -1,4 +1,4 @@
-"""Paper 2 tables (Markdown) and the numbers quoted in the text, from the result JSON files.
+"""Masking-study tables (Markdown) and the numbers quoted in the text, from the result JSON files.
 
 Writes tables.md (sections "## Table <name>.") and numbers.json (key -> formatted string).
 v2 adds Table R (D2 with every block order), Table X (E2 robustness) and Table PC (principal
@@ -482,7 +482,7 @@ def numbers_v2(re_, rb, util) -> dict:
     return out
 
 
-# ---------------------------------------------------------------- v3: recall against the source
+# ---------------------------------------------------------------- Recall against the source
 
 SERIES_LABEL = {"us_mkt": "US Mkt-RF", "us_smb": "US SMB", "us_hml": "US HML", "us_mom": "US Mom",
                 "eu_mkt": "Europe Mkt-RF", "eu_hml": "Europe HML", "eu_wml": "Europe WML"}
@@ -508,7 +508,7 @@ def table_recall(rc) -> str:
 
 
 def numbers_v3(rc) -> dict:
-    """Numbers quoted in the v3 text from recall.json."""
+    """Numbers quoted in the text from recall.json."""
     out: dict[str, str] = {}
     src = lambda s: "mean" if s == "mean_guess" else SHORT[s].lower()  # noqa: E731
     for a in rc["accuracy"]:

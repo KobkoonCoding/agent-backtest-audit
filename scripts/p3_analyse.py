@@ -1,4 +1,4 @@
-"""Score the Paper 3 calls against realised returns and write every table and headline number.
+"""Score the factor-names calls against realised returns and write every table and headline number.
 
 Usage:
   python -P scripts/p3_analyse.py --data-dir <jkp_eu> --out results/p3-names-2026-12

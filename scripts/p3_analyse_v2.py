@@ -1,4 +1,4 @@
-"""Paper 3 v2: benchmarks, recall controls and the exploratory publication-year analysis.
+"""Factor-names study: benchmarks, recall controls and the exploratory publication-year analysis.
 
 Usage:
   python -P scripts/p3_analyse_v2.py --data-dir <jkp_eu> --out results/p3-names-2026-12

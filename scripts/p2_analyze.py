@@ -1,6 +1,6 @@
-"""Score every Paper 2 experiment from the items, the ledger and the open-period data.
+"""Score every masking-study experiment from the items, the ledger and the open-period data.
 
-Writes JSON results to the results folder: e1.json, e2.json, e3.json, utility.json, and (v2)
+Writes JSON results to the results folder: e1.json, e2.json, e3.json, utility.json, and
 reassembly.json (D2 attacked with every block order) and robust.json (E2 robustness, negative
 controls, principal-component removal).
 Usage: python -P scripts/p2_analyze.py --data-dir <jkp dir> --out results/p2-masking-2026-12
@@ -346,7 +346,7 @@ def run_e3(items, panels) -> dict:
     return out
 
 
-# ---------------------------------------------------------------- D2 with every block order (v2)
+# ---------------------------------------------------------------- D2 with every block order
 
 def reassembly_records(items, panels, targets, names, source: str) -> list[dict]:
     """D2 items attacked by an attacker who knows the mask and tries every block order."""
@@ -395,7 +395,7 @@ def run_reassembly(items, panels, rows) -> dict:
             "order": order_rates(recs), "order_moved": order_rates(moved), "items": recs}
 
 
-# ---------------------------------------------------------------- E2 robustness (v2)
+# ---------------------------------------------------------------- E2 robustness
 
 ROBUST_VARIANTS = ("base", "drop12", "winsor", "market", "longshort", "pc1")
 MARKET_SERIES = ("us_mkt", "eu_mkt")
