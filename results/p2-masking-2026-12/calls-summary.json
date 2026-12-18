@@ -1,0 +1,35 @@
+{
+ "calls": {
+  "total": 897,
+  "failed": 8,
+  "failed_safeguard": 3,
+  "failed_parse": 5,
+  "failed_unrecovered": 0,
+  "by": {
+   "e1|claude-haiku-5-5": 120,
+   "e1|claude-opus-5-5": 122,
+   "e1|claude-sonnet-5-5": 120,
+   "e1_high|claude-sonnet-5-5": 30,
+   "e2|claude-haiku-5-5": 110,
+   "e2|claude-opus-5-5": 105,
+   "e2|claude-sonnet-5-5": 105,
+   "e4|claude-opus-5-5": 91,
+   "e4|claude-sonnet-5-5": 90,
+   "smoke|claude-haiku-5-5": 1,
+   "smoke|claude-opus-5-5": 1,
+   "smoke|claude-sonnet-5-5": 2
+  },
+  "first": "2026-12-18T04:06:14+00:00",
+  "last": "2026-12-18T04:51:23+00:00",
+  "cli": [
+   "2.1.352 (Claude Code)"
+  ],
+  "cost_usd": 14.21987406,
+  "models_reported": [
+   "claude-haiku-5-5",
+   "claude-opus-5-5",
+   "claude-sonnet-5-5"
+  ]
+ },
+ "ledger_ok": true
+}

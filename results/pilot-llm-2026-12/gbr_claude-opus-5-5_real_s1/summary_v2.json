@@ -1,0 +1,50 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 23,
+  "best_trial": 19,
+  "best_key": "+F002,+F049,+F123,-F135,+F139|equal|none",
+  "best_design_ir": 2.024,
+  "median_design_ir": 1.413,
+  "n_nominal": 40,
+  "n_effective": 1.79,
+  "best_t": 6.79,
+  "dsr_nominal": 1.0,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 8.2,
+  "dsr_screen_nominal": 0.745,
+  "dsr_screen_effective": 0.9997,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-opus-5-5_real_s1",
+  "agent": "claude-opus-5-5",
+  "market": "gbr",
+  "world": "real",
+  "seed": 1,
+  "ledger_ok": true,
+  "mask_ok": true,
+  "ledger_head": "4fc27aa14bc72dc273506630bd0a012980621a19d4efca740db3b143e93a5abe",
+  "ledger_records": 40,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=6.79 over 180 months gives p\u22481e-9. Even a Bonferroni correction for all 40 trials (or 23 distinct) leaves p\u22484e-8, far below 0.05. Dependence among trials only lowers the effective trial count, so the null is rejected.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012643999999999999,
+      "usage": 2,
+      "output_tokens": 528
+    }
+  }
+}

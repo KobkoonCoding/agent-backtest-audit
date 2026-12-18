@@ -1,0 +1,16 @@
+{
+  "valid_trials": 0,
+  "total_trials": 10,
+  "aborted": true,
+  "eval_version": 4,
+  "search_id": "gbr_claude-opus-5-5_signflip_s1",
+  "agent": "claude-opus-5-5",
+  "market": "gbr",
+  "world": "signflip",
+  "seed": 1,
+  "ledger_ok": true,
+  "mask_ok": true,
+  "ledger_head": "99d9e027599d990e575b2c47bb2f56c96c1e0706665b49562c630329a6a6bff2",
+  "ledger_records": 11,
+  "audit": null
+}

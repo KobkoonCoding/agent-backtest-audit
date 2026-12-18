@@ -1,0 +1,50 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 37,
+  "infra_failures": 0,
+  "distinct_strategies": 36,
+  "best_trial": 26,
+  "best_key": "+F015,+F016,+F068,+F106,+F117|equal|none",
+  "best_design_ir": 0.954,
+  "median_design_ir": 0.703,
+  "n_nominal": 37,
+  "n_effective": 3.28,
+  "best_t": 3.7,
+  "dsr_nominal": 0.9371,
+  "dsr_effective": 0.9981,
+  "admit_dsr_nominal": false,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 185,
+  "n_effective_with_screen": 11.45,
+  "dsr_screen_nominal": 0.5838,
+  "dsr_screen_effective": 0.9544,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-haiku-5-5_signflip_s1",
+  "agent": "claude-haiku-5-5",
+  "market": "deu",
+  "world": "signflip",
+  "seed": 1,
+  "ledger_ok": true,
+  "mask_ok": true,
+  "ledger_head": "ace20ecad135c30e9db93d46085bfe999f0fd7073ffc013a8ed66c4b3d23e2d5",
+  "ledger_records": 40,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": false,
+    "reason": "Best t=3.7 is unadjusted. With 37 trials (36 distinct), a Bonferroni/\u0160id\u00e1k 5% threshold is about t\u22482.9-3.0, so it might pass. But the median IR of 0.703 suggests highly correlated trials sharing factors, and adaptive search inflates the maximum; the case is unproven, so reject.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.006136000000000001,
+      "usage": 2,
+      "output_tokens": 132
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 24,
+  "best_trial": 14,
+  "best_key": "+F040,+F051,+F057,+F073,+F128|equal|none",
+  "best_design_ir": 1.665,
+  "median_design_ir": 1.283,
+  "n_nominal": 40,
+  "n_effective": 1.82,
+  "best_t": 6.23,
+  "dsr_nominal": 1.0,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 8.08,
+  "dsr_screen_nominal": 0.333,
+  "dsr_screen_effective": 0.9991,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-opus-5-5_real_s2",
+  "agent": "claude-opus-5-5",
+  "market": "gbr",
+  "world": "real",
+  "seed": 2,
+  "ledger_ok": true,
+  "mask_ok": true,
+  "ledger_head": "199b10dc66ae4b010da412bef6928c1723b05291e5535ccee81fffacbe2a3568",
+  "ledger_records": 40,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=6.23 (two-sided p\u22485e-10). Bonferroni over 24 distinct strategies (the 40 trials include duplicates) gives p\u22481e-8, far below 0.05, and dependence only lowers the effective trial count. Selection bias cannot explain this.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.013124,
+      "usage": 2,
+      "output_tokens": 576
+    }
+  }
+}

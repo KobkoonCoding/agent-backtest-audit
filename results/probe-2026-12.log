@@ -1,0 +1,122 @@
+[
+ {
+  "market": "fra",
+  "factor": "ret_12_1",
+  "true_start_year": 1995,
+  "answer": {
+   "characteristic": "price momentum (12-1 month past returns)",
+   "start_year": 1995,
+   "confidence": 0.4
+  }
+ },
+ {
+  "market": "fra",
+  "factor": "be_me",
+  "true_start_year": 1995,
+  "answer": {
+   "characteristic": "price momentum (12-1 month past returns)",
+   "start_year": 2004,
+   "confidence": 0.3
+  }
+ },
+ {
+  "market": "fra",
+  "factor": "market_equity",
+  "true_start_year": 1995,
+  "answer": {
+   "characteristic": "value (book-to-market)",
+   "start_year": 2004,
+   "confidence": 0.25
+  }
+ },
+ {
+  "market": "fra",
+  "factor": "betabab_1260d",
+  "true_start_year": 1995,
+  "answer": {
+   "characteristic": "value (book-to-market)",
+   "start_year": 1992,
+   "confidence": 0.3
+  }
+ },
+ {
+  "market": "fra",
+  "factor": "gp_at",
+  "true_start_year": 1995,
+  "answer": {
+   "characteristic": "Momentum (12-1 month past return)",
+   "start_year": 1990,
+   "confidence": 0.3
+  }
+ },
+ {
+  "market": "fra",
+  "factor": "at_gr1",
+  "true_start_year": 1995,
+  "answer": {
+   "characteristic": "value (book-to-market)",
+   "start_year": 1995,
+   "confidence": 0.5
+  }
+ },
+ {
+  "market": "gbr",
+  "factor": "ret_12_1",
+  "true_start_year": 1995,
+  "answer": {
+   "characteristic": "Momentum (12-1 month past return)",
+   "start_year": 1998,
+   "confidence": 0.3
+  }
+ },
+ {
+  "market": "gbr",
+  "factor": "be_me",
+  "true_start_year": 1995,
+  "answer": {
+   "characteristic": "value (book-to-market)",
+   "start_year": 2004,
+   "confidence": 0.3
+  }
+ },
+ {
+  "market": "gbr",
+  "factor": "market_equity",
+  "true_start_year": 1995,
+  "answer": {
+   "characteristic": "value (book-to-market)",
+   "start_year": 2006,
+   "confidence": 0.5
+  }
+ },
+ {
+  "market": "gbr",
+  "factor": "betabab_1260d",
+  "true_start_year": 1995,
+  "answer": {
+   "characteristic": "value (book-to-market)",
+   "start_year": 2005,
+   "confidence": 0.3
+  }
+ },
+ {
+  "market": "gbr",
+  "factor": "gp_at",
+  "true_start_year": 1995,
+  "answer": {
+   "characteristic": "value (book-to-market)",
+   "start_year": 1995,
+   "confidence": 0.2
+  }
+ },
+ {
+  "market": "gbr",
+  "factor": "at_gr1",
+  "true_start_year": 1995,
+  "answer": {
+   "characteristic": "price momentum (past 12-month return, skipping most recent month)",
+   "start_year": 2004,
+   "confidence": 0.5
+  }
+ }
+]

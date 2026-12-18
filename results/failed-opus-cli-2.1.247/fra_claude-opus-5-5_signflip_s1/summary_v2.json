@@ -1,0 +1,16 @@
+{
+  "valid_trials": 0,
+  "total_trials": 40,
+  "aborted": false,
+  "eval_version": 4,
+  "search_id": "fra_claude-opus-5-5_signflip_s1",
+  "agent": "claude-opus-5-5",
+  "market": "fra",
+  "world": "signflip",
+  "seed": 1,
+  "ledger_ok": true,
+  "mask_ok": true,
+  "ledger_head": "2f84a0d297ca7fc58f30d5265ef4b4d8d4f0c3baed3eed4b48e27406c9bf2661",
+  "ledger_records": 40,
+  "audit": null
+}

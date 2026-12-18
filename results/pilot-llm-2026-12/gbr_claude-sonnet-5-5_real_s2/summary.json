@@ -1,0 +1,40 @@
+{
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 9,
+  "best_trial": 5,
+  "best_key": "+F051,+F057,+F073,+F076,+F128|equal|none",
+  "best_design_ir": 1.512,
+  "median_design_ir": 1.512,
+  "n_nominal": 40,
+  "n_effective": 1.31,
+  "best_t": 5.86,
+  "dsr_nominal": 1.0,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-sonnet-5-5_real_s2",
+  "agent": "claude-sonnet-5-5",
+  "market": "gbr",
+  "world": "real",
+  "seed": 2,
+  "budget": 40,
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": false,
+    "reason": "40 trials collapse to 9 distinct strategies, and the median IR equals the best (duplicates). Adjusting for 9 effective trials, t=5.86 (IR 1.51 over 15 years) would likely still pass, but the evidence is insufficient: adaptive search, no out-of-sample data, and zero turnover is suspect.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.006076000000000001,
+      "usage": 2,
+      "output_tokens": 126
+    }
+  }
+}

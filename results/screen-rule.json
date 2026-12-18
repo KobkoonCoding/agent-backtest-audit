@@ -1,0 +1,84 @@
+[
+  {
+    "market": "deu",
+    "rule": "top5_by_design_ir",
+    "weighting": "equal",
+    "factors": [
+      "f_score",
+      "resff3_12_1",
+      "emp_gr1",
+      "mispricing_perf",
+      "cop_at"
+    ],
+    "design_ir": 1.57,
+    "validation_ir": 1.04,
+    "holdout_ir": 0.434
+  },
+  {
+    "market": "deu",
+    "rule": "top5_by_design_ir",
+    "weighting": "inverse_vol",
+    "factors": [
+      "f_score",
+      "resff3_12_1",
+      "emp_gr1",
+      "mispricing_perf",
+      "cop_at"
+    ],
+    "design_ir": 1.669,
+    "validation_ir": 1.031,
+    "holdout_ir": 0.423
+  },
+  {
+    "market": "fra",
+    "rule": "top5_by_design_ir",
+    "weighting": "equal",
+    "factors": [
+      "ni_inc8q",
+      "fcf_me",
+      "seas_1_1an",
+      "niq_su",
+      "ocf_me"
+    ],
+    "design_ir": 1.125
+  },
+  {
+    "market": "fra",
+    "rule": "top5_by_design_ir",
+    "weighting": "inverse_vol",
+    "factors": [
+      "ni_inc8q",
+      "fcf_me",
+      "seas_1_1an",
+      "niq_su",
+      "ocf_me"
+    ],
+    "design_ir": 1.303
+  },
+  {
+    "market": "gbr",
+    "rule": "top5_by_design_ir",
+    "weighting": "equal",
+    "factors": [
+      "resff3_12_1",
+      "cop_at",
+      "ebit_bev",
+      "ni_be",
+      "fcf_me"
+    ],
+    "design_ir": 1.512
+  },
+  {
+    "market": "gbr",
+    "rule": "top5_by_design_ir",
+    "weighting": "inverse_vol",
+    "factors": [
+      "resff3_12_1",
+      "cop_at",
+      "ebit_bev",
+      "ni_be",
+      "fcf_me"
+    ],
+    "design_ir": 1.413
+  }
+]

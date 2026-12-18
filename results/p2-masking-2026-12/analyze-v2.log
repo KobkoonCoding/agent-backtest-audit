@@ -1,0 +1,14 @@
+wrote utility.json
+pc removal done
+wrote robust.json
+reassembly claude-haiku-5-5 done
+reassembly claude-sonnet-5-5 done
+reassembly claude-opus-5-5 done
+reassembly public deu done
+reassembly public fra done
+reassembly public gbr done
+wrote reassembly.json
+
+real	10m20.625s
+user	0m0.016s
+sys	0m0.000s

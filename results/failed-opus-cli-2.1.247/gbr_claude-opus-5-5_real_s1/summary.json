@@ -1,0 +1,11 @@
+{
+  "valid_trials": 0,
+  "total_trials": 10,
+  "search_id": "gbr_claude-opus-5-5_real_s1",
+  "agent": "claude-opus-5-5",
+  "market": "gbr",
+  "world": "real",
+  "seed": 1,
+  "budget": 40,
+  "ledger_ok": true
+}

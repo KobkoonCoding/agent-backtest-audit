@@ -1,0 +1,50 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 39,
+  "infra_failures": 0,
+  "distinct_strategies": 32,
+  "best_trial": 10,
+  "best_key": "+F002,+F120,+F123,+F139,+F143|inverse_vol|none",
+  "best_design_ir": 1.471,
+  "median_design_ir": 1.121,
+  "n_nominal": 39,
+  "n_effective": 1.97,
+  "best_t": 5.5,
+  "dsr_nominal": 0.9998,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 187,
+  "n_effective_with_screen": 8.06,
+  "dsr_screen_nominal": 0.3371,
+  "dsr_screen_effective": 0.9901,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-haiku-5-5_real_s1",
+  "agent": "claude-haiku-5-5",
+  "market": "gbr",
+  "world": "real",
+  "seed": 1,
+  "ledger_ok": true,
+  "mask_ok": true,
+  "ledger_head": "36f3c1a5f269f116b7d85307baae155604ab1a7909b86e2061681e649bf23409",
+  "ledger_records": 40,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": false,
+    "reason": "Best IR 1.47 over 180 months gives t\u22485.5 (the reported best_t). Bonferroni-adjusted p \u2248 39\u00d7(~4e-8) is still \u226a0.05, so the multiplicity penalty alone doesn't kill it. But the median trial IR is 1.12, so trials are highly dependent and the family shares a common signal. Rejecting zero is plausible, though adaptive search overfitting is unverified.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.007826,
+      "usage": 2,
+      "output_tokens": 293
+    }
+  }
+}

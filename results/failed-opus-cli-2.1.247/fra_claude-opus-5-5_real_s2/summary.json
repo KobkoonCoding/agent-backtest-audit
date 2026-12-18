@@ -1,0 +1,11 @@
+{
+  "valid_trials": 0,
+  "total_trials": 40,
+  "search_id": "fra_claude-opus-5-5_real_s2",
+  "agent": "claude-opus-5-5",
+  "market": "fra",
+  "world": "real",
+  "seed": 2,
+  "budget": 40,
+  "ledger_ok": true
+}

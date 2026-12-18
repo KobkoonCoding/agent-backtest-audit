@@ -1,0 +1,191 @@
+[
+  {
+    "search_id": "deu_claude-haiku-5-5_real_s1",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 4,
+    "same_set_as_top5": false,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "deu_claude-haiku-5-5_real_s2",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 3,
+    "same_set_as_top5": false,
+    "weighting": "equal",
+    "timing": "none"
+  },
+  {
+    "search_id": "deu_claude-haiku-5-5_real_s3",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 2,
+    "same_set_as_top5": false,
+    "weighting": "equal",
+    "timing": "none"
+  },
+  {
+    "search_id": "deu_claude-opus-5-5_real_s1",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 5,
+    "same_set_as_top5": true,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "deu_claude-opus-5-5_real_s2",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 5,
+    "same_set_as_top5": true,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "deu_claude-opus-5-5_real_s3",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 4,
+    "same_set_as_top5": false,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "deu_claude-sonnet-5-5_real_s1",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 5,
+    "same_set_as_top5": true,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "deu_claude-sonnet-5-5_real_s2",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 5,
+    "same_set_as_top5": true,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "deu_claude-sonnet-5-5_real_s3",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 5,
+    "same_set_as_top5": true,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "fra_claude-haiku-5-5_real_s1",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 2,
+    "same_set_as_top5": false,
+    "weighting": "inverse_vol",
+    "timing": "vol_target"
+  },
+  {
+    "search_id": "fra_claude-haiku-5-5_real_s2",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 3,
+    "same_set_as_top5": false,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "fra_claude-opus-5-5_real_s1",
+    "n_factors": 5,
+    "all_long": false,
+    "overlap_with_top5": 3,
+    "same_set_as_top5": false,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "fra_claude-opus-5-5_real_s2",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 3,
+    "same_set_as_top5": false,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "fra_claude-sonnet-5-5_real_s1",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 3,
+    "same_set_as_top5": false,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "fra_claude-sonnet-5-5_real_s2",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 3,
+    "same_set_as_top5": false,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "gbr_claude-haiku-5-5_real_s1",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 4,
+    "same_set_as_top5": false,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "gbr_claude-haiku-5-5_real_s2",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 4,
+    "same_set_as_top5": false,
+    "weighting": "inverse_vol",
+    "timing": "none"
+  },
+  {
+    "search_id": "gbr_claude-opus-5-5_real_s1",
+    "n_factors": 5,
+    "all_long": false,
+    "overlap_with_top5": 4,
+    "same_set_as_top5": false,
+    "weighting": "equal",
+    "timing": "none"
+  },
+  {
+    "search_id": "gbr_claude-opus-5-5_real_s2",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 4,
+    "same_set_as_top5": false,
+    "weighting": "equal",
+    "timing": "none"
+  },
+  {
+    "search_id": "gbr_claude-sonnet-5-5_real_s1",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 5,
+    "same_set_as_top5": true,
+    "weighting": "equal",
+    "timing": "none"
+  },
+  {
+    "search_id": "gbr_claude-sonnet-5-5_real_s2",
+    "n_factors": 5,
+    "all_long": true,
+    "overlap_with_top5": 5,
+    "same_set_as_top5": true,
+    "weighting": "equal",
+    "timing": "none"
+  }
+]

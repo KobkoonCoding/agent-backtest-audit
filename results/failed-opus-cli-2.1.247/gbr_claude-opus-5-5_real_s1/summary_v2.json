@@ -1,0 +1,16 @@
+{
+  "valid_trials": 0,
+  "total_trials": 10,
+  "aborted": true,
+  "eval_version": 4,
+  "search_id": "gbr_claude-opus-5-5_real_s1",
+  "agent": "claude-opus-5-5",
+  "market": "gbr",
+  "world": "real",
+  "seed": 1,
+  "ledger_ok": true,
+  "mask_ok": true,
+  "ledger_head": "408e860dd19858e4516db57dfb40431c502845c7e5cc53ad4c1f27a3705da51e",
+  "ledger_records": 11,
+  "audit": null
+}

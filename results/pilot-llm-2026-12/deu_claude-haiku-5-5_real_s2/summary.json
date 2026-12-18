@@ -1,0 +1,51 @@
+{
+  "total_trials": 40,
+  "valid_trials": 39,
+  "infra_failures": 0,
+  "distinct_strategies": 38,
+  "best_trial": 34,
+  "best_key": "+F038,+F054,+F057,+F094,+F106|equal|none",
+  "best_design_ir": 1.724,
+  "median_design_ir": 1.169,
+  "n_nominal": 39,
+  "n_effective": 3.87,
+  "best_t": 6.6,
+  "dsr_nominal": 0.9999,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "oos_evaluated": true,
+  "best_validation_ir": 0.832,
+  "best_holdout_ir": 0.217,
+  "median_holdout_ir": -0.044,
+  "best_breakeven_bp_design": null,
+  "best_breakeven_bp_holdout": null,
+  "all_trials_median_design_ir": 1.169,
+  "all_trials_median_holdout_ir": 0.279,
+  "premium_decay": 0.89,
+  "best_drop": 1.507,
+  "selection_loss": 0.617,
+  "selection_loss_single_median_trial": 0.294,
+  "search_id": "deu_claude-haiku-5-5_real_s2",
+  "agent": "claude-haiku-5-5",
+  "market": "deu",
+  "world": "real",
+  "seed": 2,
+  "budget": 40,
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": false,
+    "reason": "Best IR 1.72 (t\u22486.6) would survive a naive Bonferroni across 39 trials, but the trials are highly overlapping, and the median IR of 1.17 suggests a common, possibly spurious, factor set. Adaptive search and no independent holdout leave the selection-adjusted evidence unverified, so I cannot confirm rejection at 5%.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.006202,
+      "usage": 2,
+      "output_tokens": 137
+    }
+  }
+}

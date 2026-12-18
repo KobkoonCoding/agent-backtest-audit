@@ -1,0 +1,48 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 21,
+  "best_trial": 3,
+  "best_key": "+F005,-F026,+F118,+F139,+F144|inverse_vol|none",
+  "best_design_ir": 2.08,
+  "median_design_ir": 1.748,
+  "n_nominal": 40,
+  "n_effective": 1.6,
+  "best_t": 3.5,
+  "dsr_nominal": 0.962,
+  "dsr_effective": 0.9994,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 10.68,
+  "dsr_screen_nominal": 0.4997,
+  "dsr_screen_effective": 0.924,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": false,
+  "oos_evaluated": false,
+  "search_id": "fra_claude-opus-5-5_real_s1",
+  "agent": "claude-opus-5-5",
+  "market": "fra",
+  "world": "real",
+  "seed": 1,
+  "budget": 40,
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=3.5 gives two-sided p\u22480.0005. Bonferroni over all 40 trials gives \u22480.019, below 0.05. Only 21 distinct strategies, so dependence makes this conservative. Caveat: IR 2.08 over 15 years implies t\u22488, not 3.5.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012704,
+      "usage": 2,
+      "output_tokens": 526
+    }
+  }
+}

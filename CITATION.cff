@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "agent-backtest-audit: search-aware evaluation of AI-agent backtests"
+authors:
+  - family-names: Janngam
+    given-names: Kobkoon
+    orcid: "https://orcid.org/0009-0003-9196-5018"
+    affiliation: "Chiang Mai University"
+license: MIT
+version: "0.1.0"

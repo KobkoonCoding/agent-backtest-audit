@@ -1,0 +1,16 @@
+{
+  "valid_trials": 0,
+  "total_trials": 40,
+  "aborted": false,
+  "eval_version": 4,
+  "search_id": "fra_claude-opus-5-5_real_s2",
+  "agent": "claude-opus-5-5",
+  "market": "fra",
+  "world": "real",
+  "seed": 2,
+  "ledger_ok": true,
+  "mask_ok": true,
+  "ledger_head": "9a82f79eee55601f0835028ce7102f7aafb05a9acdc2310af64ff4e88a115ab2",
+  "ledger_records": 40,
+  "audit": null
+}

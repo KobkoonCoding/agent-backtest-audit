@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+# Derived return series are not redistributed (JKP data licence CC BY-NC 4.0).
+results/**/series/
+# Files that embed JKP return windows (CC BY-NC 4.0): available from the author on request.
+results/p2-masking-2026-12/items.json
+results/p2-masking-2026-12/calls.jsonl
+results/probe-2026-12/probe.json
+# Files that quote the JKP documentation (no licence stated): rebuild with scripts/p3_factor_meta.py.
+results/p3-names-2026-12/factor_meta.csv
+results/p3-names-2026-12/factor_meta_report.json
+results/p3-names-2026-12/prompts.md
+results/p3-names-2026-12/prompts_v2.md
+results/p3-names-2026-12/calls.jsonl
