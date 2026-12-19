@@ -88,18 +88,19 @@ python -P scripts/tables.py results/pilot-llm-2026-12 results/baseline-random-20
 
 LLM outputs vary between runs, so a re-run gives new ledgers; the published ledgers are the record.
 
-## Pilot C (pre-registered, 19 December 2026)
+## Pilot C (pre-specified analysis plan, 19 December 2026)
 
 120 searches of 40 trials by Claude Haiku 5.5 and Sonnet 5.5 on the 1995-2009 design data of
 Germany, France and the United Kingdom, each in its own new world: 48 sign-flip worlds (no edge) and
 72 planted worlds (one factor with an expected annualised Sharpe ratio of 1.0 or 0.5). Random search
-(20 per world) and the top-five rule run in the same worlds. The plan was written before the first
-model call; `results/pilot-c-2026-12/` holds its SHA-256 (`prereg.sha256`), the deviations,
-`tables.md` (registered tables, Wilson 95% intervals) and `exploratory.md` (not registered). The plan
-itself is available from the author on request.
+(20 per world) and the top-five rule run in the same worlds. The analysis plan was written and hashed
+before the first model call; it was not filed with a public registry. `results/pilot-c-2026-12/`
+holds its SHA-256 (`prereg.sha256`), the deviations, `tables.md` (the planned tables, Wilson 95%
+intervals) and `exploratory.md` (not in the plan). The plan itself is available from the author on
+request.
 
 - No edge: the DSR on the proposed trials admitted a false best trial in 22 to 47 of 48 agent
-  searches across the registered variance and count choices (44 with the published variance term and
+  searches across the planned variance and count choices (44 with the published variance term and
   the nominal count); random search, 0 to 22 of 960. The top-five rule, scored as one trial: 45 of 48.
 - Planted edge at 1.0: the agents' best trial held it in 48 of 48 searches (random search: 224 of
   960). The DSR that adds the 148 factor statistics with the nominal count admitted no false best
@@ -109,7 +110,7 @@ itself is available from the author on request.
   variance term; with the factors' own variance it admits 25 of 48 false best trials.
 
 ```bash
-bash scripts/run_pilot_c.sh data/jkp_eu results/pilot-c-2026-12 <pre-registration file> 3
+bash scripts/run_pilot_c.sh data/jkp_eu results/pilot-c-2026-12 <analysis plan file> 3
 python -P scripts/pilot_c_analyse.py --data-dir data/jkp_eu --results results/pilot-c-2026-12
 python -P scripts/pilot_c_explore.py --data-dir data/jkp_eu --results results/pilot-c-2026-12
 ```
