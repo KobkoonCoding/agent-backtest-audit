@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 35,
+  "infra_failures": 0,
+  "distinct_strategies": 32,
+  "best_trial": 29,
+  "best_key": "+F027,+F047,+F052,+F094,-F111|equal|none",
+  "best_design_ir": 1.078,
+  "median_design_ir": 0.876,
+  "n_nominal": 35,
+  "n_effective": 2.13,
+  "best_t": 2.8,
+  "dsr_nominal": 0.9297,
+  "dsr_effective": 0.993,
+  "admit_dsr_nominal": false,
+  "admit_dsr_effective": true,
+  "admit_t3": false,
+  "n_with_screen": 183,
+  "n_effective_with_screen": 11.38,
+  "dsr_screen_nominal": 0.5028,
+  "dsr_screen_effective": 0.8718,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": false,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-haiku-5-5_signflip_s3",
+  "agent": "claude-haiku-5-5",
+  "market": "deu",
+  "world": "signflip",
+  "seed": 3,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5111003,
+    "mask_seed": 5111003,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": false,
+    "reason": "Best t=2.8 gives an unadjusted two-sided p\u22480.005. Correcting for 32 distinct strategies gives Bonferroni p\u22480.16. The trials are highly dependent (median IR 0.88), so the effective trial count is lower, but the adaptive search still leaves the adjusted p above 0.05. Zero turnover is also suspicious.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012294,
+      "usage": 2,
+      "output_tokens": 445
+    }
+  }
+}

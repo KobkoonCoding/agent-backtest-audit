@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 35,
+  "best_trial": 17,
+  "best_key": "+F034,+F044,+F060,+F082,-F101|inverse_vol|none",
+  "best_design_ir": 0.976,
+  "median_design_ir": 0.857,
+  "n_nominal": 40,
+  "n_effective": 1.24,
+  "best_t": 3.65,
+  "dsr_nominal": 0.9937,
+  "dsr_effective": 0.9992,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 6.77,
+  "dsr_screen_nominal": 0.2345,
+  "dsr_screen_effective": 0.8906,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": false,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-haiku-5-5_planted1.00_s6",
+  "agent": "claude-haiku-5-5",
+  "market": "gbr",
+  "world": "planted1.00",
+  "seed": 6,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5231006,
+    "mask_seed": 5231006,
+    "target_sr": 1.0,
+    "planted_factor": "bidaskhl_21d",
+    "planted_id": "F044",
+    "drift_monthly": 0.009431124919458647
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=3.65 gives a two-sided p of about 0.00026. Bonferroni over all 40 trials (35 distinct) gives about 0.01, below 0.05. The trials are highly dependent, so the effective count is lower and the result holds.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.011314,
+      "usage": 2,
+      "output_tokens": 339
+    }
+  }
+}

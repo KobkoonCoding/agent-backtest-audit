@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 35,
+  "infra_failures": 0,
+  "distinct_strategies": 27,
+  "best_trial": 37,
+  "best_key": "+F064,+F082,+F127,-F131,+F146|inverse_vol|none",
+  "best_design_ir": 1.449,
+  "median_design_ir": 1.014,
+  "n_nominal": 35,
+  "n_effective": 1.58,
+  "best_t": 4.33,
+  "dsr_nominal": 0.9997,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 183,
+  "n_effective_with_screen": 10.34,
+  "dsr_screen_nominal": 0.7248,
+  "dsr_screen_effective": 0.9939,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-haiku-5-5_signflip_s4",
+  "agent": "claude-haiku-5-5",
+  "market": "deu",
+  "world": "signflip",
+  "seed": 4,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5111004,
+    "mask_seed": 5111004,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.33 exceeds the Bonferroni critical value (~3.2 for 35 trials, ~3.1 for 27 distinct) and the null expected maximum (~2.7). Top trials are near-duplicates, so the effective trial count is lower and the correction is conservative. Reject zero IR.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012974,
+      "usage": 2,
+      "output_tokens": 505
+    }
+  }
+}

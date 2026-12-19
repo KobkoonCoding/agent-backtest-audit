@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 28,
+  "best_trial": 20,
+  "best_key": "+F022,+F036,+F051,+F054,+F129|equal|none",
+  "best_design_ir": 1.206,
+  "median_design_ir": 1.016,
+  "n_nominal": 40,
+  "n_effective": 1.32,
+  "best_t": 4.67,
+  "dsr_nominal": 1.0,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 7.46,
+  "dsr_screen_nominal": 0.367,
+  "dsr_screen_effective": 0.9822,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-sonnet-5-5_planted1.00_s5",
+  "agent": "claude-sonnet-5-5",
+  "market": "deu",
+  "world": "planted1.00",
+  "seed": 5,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5212005,
+    "mask_seed": 5212005,
+    "target_sr": 1.0,
+    "planted_factor": "market_equity",
+    "planted_id": "F054",
+    "drift_monthly": 0.00880028731203858
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.67 (IR 1.206\u00d7\u221a15). Bonferroni over 40 trials (28 distinct, overlapping, so fewer effective) needs |t|\u22483.2; adjusted p is about 1e-4, well below 0.05. Rejects zero true IR.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012434,
+      "usage": 2,
+      "output_tokens": 459
+    }
+  }
+}

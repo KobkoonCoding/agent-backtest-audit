@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 28,
+  "best_trial": 23,
+  "best_key": "+F030,+F038,+F057,+F062,+F088|inverse_vol|vol_target",
+  "best_design_ir": 1.354,
+  "median_design_ir": 1.186,
+  "n_nominal": 40,
+  "n_effective": 1.42,
+  "best_t": 4.88,
+  "dsr_nominal": 0.9999,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 7.24,
+  "dsr_screen_nominal": 0.4035,
+  "dsr_screen_effective": 0.9922,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-sonnet-5-5_signflip_s5",
+  "agent": "claude-sonnet-5-5",
+  "market": "gbr",
+  "world": "signflip",
+  "seed": 5,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5132005,
+    "mask_seed": 5132005,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.88 over 180 months. A Bonferroni correction across all 40 trials (p\u22481e-6 \u00d7 40 \u2248 4e-5) is still far below 5%, and the trials are highly dependent, so the effective number is smaller. The null of zero true IR is rejected.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.013003999999999998,
+      "usage": 2,
+      "output_tokens": 502
+    }
+  }
+}

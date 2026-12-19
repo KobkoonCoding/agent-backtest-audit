@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 25,
+  "best_trial": 15,
+  "best_key": "+F039,+F076,+F082,+F130,+F148|inverse_vol|none",
+  "best_design_ir": 3.234,
+  "median_design_ir": 2.892,
+  "n_nominal": 40,
+  "n_effective": 1.5,
+  "best_t": 5.75,
+  "dsr_nominal": 0.9999,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 8.26,
+  "dsr_screen_nominal": 0.4861,
+  "dsr_screen_effective": 0.9849,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "fra_claude-sonnet-5-5_planted1.00_s5",
+  "agent": "claude-sonnet-5-5",
+  "market": "fra",
+  "world": "planted1.00",
+  "seed": 5,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5222005,
+    "mask_seed": 5222005,
+    "target_sr": 1.0,
+    "planted_factor": "qmj_prof",
+    "planted_id": "F082",
+    "drift_monthly": 0.008645037383323628
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=5.75 gives p\u22481e-8. Even Bonferroni over all 40 trials (or 25 distinct strategies) needs only t\u22483.1\u20133.2, so the zero-IR null is rejected at 5%. The high IR (3.2) still deserves a check for leakage.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012374,
+      "usage": 2,
+      "output_tokens": 445
+    }
+  }
+}

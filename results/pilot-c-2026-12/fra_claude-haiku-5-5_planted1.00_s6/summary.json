@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 37,
+  "infra_failures": 0,
+  "distinct_strategies": 30,
+  "best_trial": 20,
+  "best_key": "+F006,+F013,+F024,+F115,-F132|inverse_vol|none",
+  "best_design_ir": 1.637,
+  "median_design_ir": 1.04,
+  "n_nominal": 37,
+  "n_effective": 3.02,
+  "best_t": 2.91,
+  "dsr_nominal": 0.8363,
+  "dsr_effective": 0.9818,
+  "admit_dsr_nominal": false,
+  "admit_dsr_effective": true,
+  "admit_t3": false,
+  "n_with_screen": 185,
+  "n_effective_with_screen": 12.41,
+  "dsr_screen_nominal": 0.6257,
+  "dsr_screen_effective": 0.9014,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": false,
+  "oos_evaluated": false,
+  "search_id": "fra_claude-haiku-5-5_planted1.00_s6",
+  "agent": "claude-haiku-5-5",
+  "market": "fra",
+  "world": "planted1.00",
+  "seed": 6,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5221006,
+    "mask_seed": 5221006,
+    "target_sr": 1.0,
+    "planted_factor": "dgp_dsale",
+    "planted_id": "F115",
+    "drift_monthly": 0.007035140309124862
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": false,
+    "reason": "Best t=2.91 (two-sided p\u22480.0036) does not survive multiplicity. Bonferroni over 30 distinct strategies gives p\u22480.11, and the top trials share a core of near-duplicate factors, so dependence cannot be shown to cut the effective trial count enough. Median IR of 1.04 also suggests a high search baseline.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.013083999999999998,
+      "usage": 2,
+      "output_tokens": 516
+    }
+  }
+}

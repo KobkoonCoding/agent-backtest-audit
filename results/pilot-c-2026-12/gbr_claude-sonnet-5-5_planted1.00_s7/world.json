@@ -1,0 +1,10 @@
+{
+  "kind": "planted",
+  "label": "planted1.00",
+  "world_seed": 5232007,
+  "mask_seed": 5232007,
+  "target_sr": 1.0,
+  "planted_factor": "dolvol_126d",
+  "planted_id": "F144",
+  "drift_monthly": 0.0076268376967229086
+}

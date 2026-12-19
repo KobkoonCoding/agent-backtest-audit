@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 25,
+  "best_trial": 32,
+  "best_key": "+F007,+F043,+F050,+F079,+F133|inverse_vol|none",
+  "best_design_ir": 1.797,
+  "median_design_ir": 1.126,
+  "n_nominal": 40,
+  "n_effective": 2.21,
+  "best_t": 4.28,
+  "dsr_nominal": 0.9961,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 11.11,
+  "dsr_screen_nominal": 0.8512,
+  "dsr_screen_effective": 0.9956,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-sonnet-5-5_planted0.50_s2",
+  "agent": "claude-sonnet-5-5",
+  "market": "deu",
+  "world": "planted0.50",
+  "seed": 2,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted0.50",
+    "world_seed": 5312002,
+    "mask_seed": 5312002,
+    "target_sr": 0.5,
+    "planted_factor": "ocf_at_chg1",
+    "planted_id": "F050",
+    "drift_monthly": 0.0038387271286646585
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.28 gives p\u22482e-5 two-sided. A Bonferroni correction for 40 trials (or 25 distinct strategies) gives about 1e-3, well under 0.05. Top trials overlap heavily, so the effective trial count is lower still. Rejects zero IR.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012006,
+      "usage": 2,
+      "output_tokens": 407
+    }
+  }
+}

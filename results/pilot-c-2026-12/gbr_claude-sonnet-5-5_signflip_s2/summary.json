@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 38,
+  "infra_failures": 0,
+  "distinct_strategies": 33,
+  "best_trial": 17,
+  "best_key": "+F001,+F023,+F050,+F084,+F143|inverse_vol|none",
+  "best_design_ir": 1.624,
+  "median_design_ir": 1.146,
+  "n_nominal": 38,
+  "n_effective": 2.1,
+  "best_t": 4.59,
+  "dsr_nominal": 0.9996,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 186,
+  "n_effective_with_screen": 9.01,
+  "dsr_screen_nominal": 0.674,
+  "dsr_screen_effective": 0.9927,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-sonnet-5-5_signflip_s2",
+  "agent": "claude-sonnet-5-5",
+  "market": "gbr",
+  "world": "signflip",
+  "seed": 2,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5132002,
+    "mask_seed": 5132002,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.59 exceeds the Bonferroni cutoff of about 3.2 (two-sided, 38 trials, 5%). That is conservative given the correlated top trials, which share factors. The expected null maximum is about 2.2. Rejecting zero true IR holds after multiplicity.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.013083999999999998,
+      "usage": 2,
+      "output_tokens": 516
+    }
+  }
+}

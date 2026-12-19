@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 37,
+  "infra_failures": 0,
+  "distinct_strategies": 37,
+  "best_trial": 20,
+  "best_key": "+F030,+F091,-F109,+F134,+F147|inverse_vol|none",
+  "best_design_ir": 1.091,
+  "median_design_ir": 0.677,
+  "n_nominal": 37,
+  "n_effective": 3.2,
+  "best_t": 3.09,
+  "dsr_nominal": 0.9853,
+  "dsr_effective": 0.9984,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 185,
+  "n_effective_with_screen": 8.14,
+  "dsr_screen_nominal": 0.743,
+  "dsr_screen_effective": 0.9762,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-haiku-5-5_signflip_s1",
+  "agent": "claude-haiku-5-5",
+  "market": "gbr",
+  "world": "signflip",
+  "seed": 1,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5131001,
+    "mask_seed": 5131001,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": false,
+    "reason": "Best t=3.09 gives two-sided p\u22480.002. Bonferroni over 37 trials gives \u22480.074, above 5%. Trials share factors, but the adaptive search and the t versus IR inconsistency (IR 1.09 over 15 years implies t\u22484.2) leave the margin too thin to reject zero.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.017984,
+      "usage": 2,
+      "output_tokens": 1006
+    }
+  }
+}

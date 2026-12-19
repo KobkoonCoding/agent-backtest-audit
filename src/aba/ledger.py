@@ -6,6 +6,8 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
+from contextlib import contextmanager
 from pathlib import Path
 
 GENESIS = "0" * 64
@@ -75,3 +77,35 @@ def head(path: Path) -> tuple[str, int]:
     """Hash of the last record and the number of records (publish these to anchor the chain)."""
     rows = read(path)
     return (rows[-1]["hash"] if rows else GENESIS), len(rows)
+
+
+class Locked(RuntimeError):
+    pass
+
+
+@contextmanager
+def exclusive(path: Path):
+    """Hold an OS lock on `path` for the block, so two processes never write one search.
+
+    Raises Locked if another process holds it. The OS releases the lock when its holder exits,
+    even if the holder is killed, so a crash leaves nothing to clean up.
+    """
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("a+b") as fh:
+        try:
+            if os.name == "nt":
+                import msvcrt
+                fh.seek(0)
+                msvcrt.locking(fh.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+                fcntl.flock(fh.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError as exc:
+            raise Locked(f"{path} is held by another process") from exc
+        try:
+            yield
+        finally:
+            if os.name == "nt":
+                fh.seek(0)
+                msvcrt.locking(fh.fileno(), msvcrt.LK_UNLCK, 1)

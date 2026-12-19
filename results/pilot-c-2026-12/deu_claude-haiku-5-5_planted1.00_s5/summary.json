@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 36,
+  "infra_failures": 0,
+  "distinct_strategies": 32,
+  "best_trial": 4,
+  "best_key": "+F072,-F079,+F097,-F114,+F146|inverse_vol|none",
+  "best_design_ir": 2.054,
+  "median_design_ir": 1.181,
+  "n_nominal": 36,
+  "n_effective": 2.1,
+  "best_t": 5.07,
+  "dsr_nominal": 0.9988,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 184,
+  "n_effective_with_screen": 10.48,
+  "dsr_screen_nominal": 0.9104,
+  "dsr_screen_effective": 0.9985,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-haiku-5-5_planted1.00_s5",
+  "agent": "claude-haiku-5-5",
+  "market": "deu",
+  "world": "planted1.00",
+  "seed": 5,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5211005,
+    "mask_seed": 5211005,
+    "target_sr": 1.0,
+    "planted_factor": "op_atl1",
+    "planted_id": "F072",
+    "drift_monthly": 0.009363825741082075
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=5.07 gives a single-test p of about 4e-7. A Bonferroni adjustment over all 36 trials gives about 1.5e-5, far below 0.05. Trial dependence only lowers the effective trial count, so the result holds.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.011969999999999998,
+      "usage": 2,
+      "output_tokens": 405
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "signflip",
+  "label": "signflip",
+  "world_seed": 5121007,
+  "mask_seed": 5121007,
+  "target_sr": null,
+  "planted_factor": null,
+  "planted_id": null,
+  "drift_monthly": null
+}

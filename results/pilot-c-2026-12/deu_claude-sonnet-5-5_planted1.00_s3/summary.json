@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 25,
+  "best_trial": 7,
+  "best_key": "+F058,+F059,+F076,+F089,+F116|inverse_vol|none",
+  "best_design_ir": 1.784,
+  "median_design_ir": 1.449,
+  "n_nominal": 40,
+  "n_effective": 2.03,
+  "best_t": 4.78,
+  "dsr_nominal": 1.0,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 11.02,
+  "dsr_screen_nominal": 0.5345,
+  "dsr_screen_effective": 0.9866,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-sonnet-5-5_planted1.00_s3",
+  "agent": "claude-sonnet-5-5",
+  "market": "deu",
+  "world": "planted1.00",
+  "seed": 3,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5212003,
+    "mask_seed": 5212003,
+    "target_sr": 1.0,
+    "planted_factor": "op_at",
+    "planted_id": "F076",
+    "drift_monthly": 0.008192822042625515
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.78 (p\u22482e-6) survives Bonferroni even at 40 trials (adjusted p\u22481e-4). Only 25 distinct strategies, and the top three are identical, so the effective trial count is lower. Zero true IR is rejected at 5%.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012794,
+      "usage": 2,
+      "output_tokens": 487
+    }
+  }
+}

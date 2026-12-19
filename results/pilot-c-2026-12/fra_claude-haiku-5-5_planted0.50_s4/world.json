@@ -1,0 +1,10 @@
+{
+  "kind": "planted",
+  "label": "planted0.50",
+  "world_seed": 5321004,
+  "mask_seed": 5321004,
+  "target_sr": 0.5,
+  "planted_factor": "coskew_21d",
+  "planted_id": "F025",
+  "drift_monthly": 0.0035922965334672877
+}

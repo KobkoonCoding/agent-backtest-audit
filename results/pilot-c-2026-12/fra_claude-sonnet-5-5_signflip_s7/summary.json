@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 35,
+  "best_trial": 31,
+  "best_key": "+F069,+F098,+F099,+F118,+F124|inverse_vol|none",
+  "best_design_ir": 2.238,
+  "median_design_ir": 1.43,
+  "n_nominal": 40,
+  "n_effective": 1.93,
+  "best_t": 3.98,
+  "dsr_nominal": 0.9915,
+  "dsr_effective": 0.9996,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 11.01,
+  "dsr_screen_nominal": 0.7456,
+  "dsr_screen_effective": 0.9706,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "fra_claude-sonnet-5-5_signflip_s7",
+  "agent": "claude-sonnet-5-5",
+  "market": "fra",
+  "world": "signflip",
+  "seed": 7,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5122007,
+    "mask_seed": 5122007,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=3.98 (two-sided p\u22487e-5). Bonferroni over 35 distinct strategies gives adjusted p\u22480.002, below 0.05; the overlapping factors make the effective trial count lower still. Caveat: IR 2.24 over 15 years implies t\u22488.7, not 3.98, so the t-statistic basis should be confirmed.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012733999999999999,
+      "usage": 2,
+      "output_tokens": 481
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "planted",
+  "label": "planted1.00",
+  "world_seed": 5211003,
+  "mask_seed": 5211003,
+  "target_sr": 1.0,
+  "planted_factor": "qmj_safety",
+  "planted_id": "F049",
+  "drift_monthly": 0.011117209830051995
+}

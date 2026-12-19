@@ -1,0 +1,222 @@
+2026-12-18T18:03:40Z start, 3 workers, 2.1.352 (Claude Code)
+# Pilot C results (3 finished LLM searches)
+
+Cells: count / searches (Wilson 95% interval). Random-search intervals treat the 20 searches in a world as independent, which they are not.
+
+## Arm S: sign-flip worlds (no edge), share admitted
+| Rule | Haiku 5.5 | Sonnet 5.5 | Both LLMs | Random (20 per world) | Top-five rule | Top-five rule, inverse vol |
+|:--|--:|--:|--:|--:|--:|--:|
+| DSR V0 nom. | 2/2 (34–100%) | 1/1 (21–100%) | 3/3 (44–100%) | 0/60 (0–6%) | 3/3 (44–100%) | 3/3 (44–100%) |
+| DSR V0 eff. | 2/2 (34–100%) | 1/1 (21–100%) | 3/3 (44–100%) | 1/60 (0–9%) | 3/3 (44–100%) | 3/3 (44–100%) |
+| DSR V1 nom. | 2/2 (34–100%) | 1/1 (21–100%) | 3/3 (44–100%) | 0/60 (0–6%) | 3/3 (44–100%) | 3/3 (44–100%) |
+| DSR V1 eff. | 2/2 (34–100%) | 1/1 (21–100%) | 3/3 (44–100%) | 0/60 (0–6%) | 3/3 (44–100%) | 3/3 (44–100%) |
+| DSR V2 clusters | 2/2 (34–100%) | 1/1 (21–100%) | 3/3 (44–100%) | 0/60 (0–6%) | 3/3 (44–100%) | 3/3 (44–100%) |
+| DSR V3 nom. | 0/2 (0–66%) | 0/1 (0–79%) | 0/3 (0–56%) | 0/60 (0–6%) | 3/3 (44–100%) | 3/3 (44–100%) |
+| DSR V3 eff. | 2/2 (34–100%) | 1/1 (21–100%) | 3/3 (44–100%) | 0/60 (0–6%) | 3/3 (44–100%) | 3/3 (44–100%) |
+| DSR+S V0 nom. | 0/2 (0–66%) | 0/1 (0–79%) | 0/3 (0–56%) | 0/60 (0–6%) | 0/3 (0–56%) | 1/3 (6–79%) |
+| DSR+S V0 eff. | 0/2 (0–66%) | 0/1 (0–79%) | 0/3 (0–56%) | 0/60 (0–6%) | 1/3 (6–79%) | 2/3 (21–94%) |
+| DSR+S V1 nom. | 0/2 (0–66%) | 0/1 (0–79%) | 0/3 (0–56%) | 0/60 (0–6%) | 0/3 (0–56%) | 1/3 (6–79%) |
+| DSR+S V1 eff. | 0/2 (0–66%) | 0/1 (0–79%) | 0/3 (0–56%) | 0/60 (0–6%) | 1/3 (6–79%) | 2/3 (21–94%) |
+| DSR+S V2 clusters | 0/2 (0–66%) | 1/1 (21–100%) | 1/3 (6–79%) | 0/60 (0–6%) | 0/3 (0–56%) | 0/3 (0–56%) |
+| DSR+S V3 nom. | 0/2 (0–66%) | 0/1 (0–79%) | 0/3 (0–56%) | 0/60 (0–6%) | 0/3 (0–56%) | 0/3 (0–56%) |
+| DSR+S V3 eff. | 0/2 (0–66%) | 0/1 (0–79%) | 0/3 (0–56%) | 0/60 (0–6%) | 1/3 (6–79%) | 1/3 (6–79%) |
+| t > 3 | 2/2 (34–100%) | 1/1 (21–100%) | 3/3 (44–100%) | 0/60 (0–6%) | 2/3 (21–94%) | 2/3 (21–94%) |
+| Auditor | 1/2 (9–91%) | 1/1 (21–100%) | 2/3 (21–94%) | – | – | – |
+
+Excluded LLM searches: none
+Unfinished searches (no summary.json): none
+Failed checks: none
+2026-12-18T18:08:53Z ALL DONE
+2026-12-18T18:10:40Z start, 3 workers, 2.1.352 (Claude Code)
+2026-12-18T18:10:44Z worker 2: fra claude-haiku-5-5 signflip - s1 exit 0
+2026-12-18T18:10:44Z worker 0: deu claude-haiku-5-5 signflip - s1 exit 0
+2026-12-18T18:10:44Z worker 1: deu claude-sonnet-5-5 signflip - s1 exit 0
+2026-12-18T18:13:46Z worker 2: gbr claude-sonnet-5-5 signflip - s1 exit 0
+2026-12-18T18:13:53Z worker 0: fra claude-sonnet-5-5 signflip - s1 exit 0
+2026-12-18T18:15:10Z worker 1: gbr claude-haiku-5-5 signflip - s1 exit 0
+2026-12-18T18:18:01Z worker 2: fra claude-haiku-5-5 planted 1.0 s1 exit 0
+2026-12-18T18:18:09Z worker 0: deu claude-haiku-5-5 planted 1.0 s1 exit 0
+2026-12-18T18:18:30Z worker 1: deu claude-sonnet-5-5 planted 1.0 s1 exit 0
+2026-12-18T18:21:09Z worker 2: gbr claude-sonnet-5-5 planted 1.0 s1 exit 0
+2026-12-18T18:21:26Z worker 0: fra claude-sonnet-5-5 planted 1.0 s1 exit 0
+2026-12-18T18:22:42Z worker 1: gbr claude-haiku-5-5 planted 1.0 s1 exit 0
+2026-12-18T18:25:33Z worker 2: fra claude-haiku-5-5 planted 0.5 s1 exit 0
+2026-12-18T18:25:35Z worker 0: deu claude-haiku-5-5 planted 0.5 s1 exit 0
+2026-12-18T18:25:50Z worker 1: deu claude-sonnet-5-5 planted 0.5 s1 exit 0
+2026-12-18T18:28:54Z worker 2: gbr claude-sonnet-5-5 planted 0.5 s1 exit 0
+2026-12-18T18:28:58Z worker 0: fra claude-sonnet-5-5 planted 0.5 s1 exit 0
+2026-12-18T18:29:53Z worker 1: gbr claude-haiku-5-5 planted 0.5 s1 exit 0
+2026-12-18T18:33:09Z worker 1: deu claude-sonnet-5-5 signflip - s2 exit 0
+2026-12-18T18:33:13Z worker 0: deu claude-haiku-5-5 signflip - s2 exit 0
+2026-12-18T18:33:16Z worker 2: fra claude-haiku-5-5 signflip - s2 exit 0
+2026-12-18T18:36:36Z worker 2: gbr claude-sonnet-5-5 signflip - s2 exit 0
+2026-12-18T18:37:06Z worker 0: fra claude-sonnet-5-5 signflip - s2 exit 0
+2026-12-18T18:37:11Z worker 1: gbr claude-haiku-5-5 signflip - s2 exit 0
+2026-12-18T18:40:33Z worker 1: deu claude-sonnet-5-5 planted 1.0 s2 exit 0
+2026-12-18T18:40:55Z worker 2: fra claude-haiku-5-5 planted 1.0 s2 exit 0
+2026-12-18T18:41:21Z worker 0: deu claude-haiku-5-5 planted 1.0 s2 exit 0
+2026-12-18T18:44:10Z worker 2: gbr claude-sonnet-5-5 planted 1.0 s2 exit 0
+2026-12-18T18:44:32Z worker 1: gbr claude-haiku-5-5 planted 1.0 s2 exit 0
+2026-12-18T18:44:41Z worker 0: fra claude-sonnet-5-5 planted 1.0 s2 exit 0
+2026-12-18T18:47:59Z worker 1: deu claude-sonnet-5-5 planted 0.5 s2 exit 0
+2026-12-18T18:48:41Z worker 2: fra claude-haiku-5-5 planted 0.5 s2 exit 0
+2026-12-18T18:48:52Z worker 0: deu claude-haiku-5-5 planted 0.5 s2 exit 0
+2026-12-18T18:51:58Z worker 1: gbr claude-haiku-5-5 planted 0.5 s2 exit 0
+2026-12-18T18:52:03Z worker 2: gbr claude-sonnet-5-5 planted 0.5 s2 exit 0
+2026-12-18T18:52:23Z worker 0: fra claude-sonnet-5-5 planted 0.5 s2 exit 0
+2026-12-18T18:55:07Z worker 1: deu claude-sonnet-5-5 signflip - s3 exit 0
+2026-12-18T18:56:10Z worker 2: fra claude-haiku-5-5 signflip - s3 exit 0
+2026-12-18T18:56:22Z worker 0: deu claude-haiku-5-5 signflip - s3 exit 0
+2026-12-18T18:59:03Z worker 1: gbr claude-haiku-5-5 signflip - s3 exit 0
+2026-12-18T18:59:17Z worker 2: gbr claude-sonnet-5-5 signflip - s3 exit 0
+2026-12-18T18:59:27Z worker 0: fra claude-sonnet-5-5 signflip - s3 exit 0
+2026-12-18T19:02:28Z worker 1: deu claude-sonnet-5-5 planted 1.0 s3 exit 0
+2026-12-18T19:03:26Z worker 2: fra claude-haiku-5-5 planted 1.0 s3 exit 0
+2026-12-18T19:03:33Z worker 0: deu claude-haiku-5-5 planted 1.0 s3 exit 0
+2026-12-18T19:06:26Z worker 1: gbr claude-haiku-5-5 planted 1.0 s3 exit 0
+2026-12-18T19:06:32Z worker 2: gbr claude-sonnet-5-5 planted 1.0 s3 exit 0
+2026-12-18T19:06:46Z worker 0: fra claude-sonnet-5-5 planted 1.0 s3 exit 0
+2026-12-18T19:09:35Z worker 1: deu claude-sonnet-5-5 planted 0.5 s3 exit 0
+2026-12-18T19:10:43Z worker 2: fra claude-haiku-5-5 planted 0.5 s3 exit 0
+2026-12-18T19:10:52Z worker 0: deu claude-haiku-5-5 planted 0.5 s3 exit 0
+2026-12-18T19:13:41Z worker 1: gbr claude-haiku-5-5 planted 0.5 s3 exit 0
+2026-12-18T19:13:51Z worker 2: gbr claude-sonnet-5-5 planted 0.5 s3 exit 0
+2026-12-18T19:14:11Z worker 0: fra claude-sonnet-5-5 planted 0.5 s3 exit 0
+2026-12-18T19:16:56Z worker 1: deu claude-sonnet-5-5 signflip - s4 exit 0
+2026-12-18T19:17:53Z worker 2: fra claude-haiku-5-5 signflip - s4 exit 0
+2026-12-18T19:18:38Z worker 0: deu claude-haiku-5-5 signflip - s4 exit 0
+2026-12-18T19:21:01Z worker 2: gbr claude-sonnet-5-5 signflip - s4 exit 0
+2026-12-18T19:21:04Z worker 1: gbr claude-haiku-5-5 signflip - s4 exit 0
+2026-12-18T19:22:04Z worker 0: fra claude-sonnet-5-5 signflip - s4 exit 0
+2026-12-18T19:24:18Z worker 1: deu claude-sonnet-5-5 planted 1.0 s4 exit 0
+2026-12-18T19:25:05Z worker 2: fra claude-haiku-5-5 planted 1.0 s4 exit 0
+2026-12-18T19:26:19Z worker 0: deu claude-haiku-5-5 planted 1.0 s4 exit 0
+2026-12-18T19:28:25Z worker 1: gbr claude-haiku-5-5 planted 1.0 s4 exit 0
+2026-12-18T19:28:27Z worker 2: gbr claude-sonnet-5-5 planted 1.0 s4 exit 0
+2026-12-18T19:29:36Z worker 0: fra claude-sonnet-5-5 planted 1.0 s4 exit 0
+2026-12-18T19:31:51Z worker 1: deu claude-sonnet-5-5 planted 0.5 s4 exit 0
+2026-12-18T19:32:44Z worker 2: fra claude-haiku-5-5 planted 0.5 s4 exit 0
+2026-12-18T19:33:35Z worker 0: deu claude-haiku-5-5 planted 0.5 s4 exit 0
+2026-12-18T19:35:41Z worker 2: gbr claude-sonnet-5-5 planted 0.5 s4 exit 0
+2026-12-18T19:35:54Z worker 1: gbr claude-haiku-5-5 planted 0.5 s4 exit 0
+2026-12-18T19:36:56Z worker 0: fra claude-sonnet-5-5 planted 0.5 s4 exit 0
+2026-12-18T19:39:01Z worker 1: deu claude-sonnet-5-5 signflip - s5 exit 0
+2026-12-18T19:39:34Z worker 2: fra claude-haiku-5-5 signflip - s5 exit 0
+2026-12-18T19:41:11Z worker 0: deu claude-haiku-5-5 signflip - s5 exit 0
+2026-12-18T19:42:37Z worker 2: gbr claude-sonnet-5-5 signflip - s5 exit 0
+2026-12-18T19:43:07Z worker 1: gbr claude-haiku-5-5 signflip - s5 exit 0
+2026-12-18T19:44:27Z worker 0: fra claude-sonnet-5-5 signflip - s5 exit 0
+2026-12-18T19:46:19Z worker 1: deu claude-sonnet-5-5 planted 1.0 s5 exit 0
+2026-12-18T19:47:00Z worker 2: fra claude-haiku-5-5 planted 1.0 s5 exit 0
+2026-12-18T19:48:41Z worker 0: deu claude-haiku-5-5 planted 1.0 s5 exit 0
+2026-12-18T19:49:59Z worker 2: gbr claude-sonnet-5-5 planted 1.0 s5 exit 0
+2026-12-18T19:50:30Z worker 1: gbr claude-haiku-5-5 planted 1.0 s5 exit 0
+2026-12-18T19:52:03Z worker 0: fra claude-sonnet-5-5 planted 1.0 s5 exit 0
+2026-12-18T19:53:46Z worker 1: deu claude-sonnet-5-5 signflip - s6 exit 0
+2026-12-18T19:54:17Z worker 2: fra claude-haiku-5-5 signflip - s6 exit 0
+2026-12-18T19:56:30Z worker 0: deu claude-haiku-5-5 signflip - s6 exit 0
+2026-12-18T19:57:13Z worker 2: gbr claude-sonnet-5-5 signflip - s6 exit 0
+2026-12-18T19:57:43Z worker 1: gbr claude-haiku-5-5 signflip - s6 exit 0
+2026-12-18T19:59:39Z worker 0: fra claude-sonnet-5-5 signflip - s6 exit 0
+2026-12-18T20:00:52Z worker 1: deu claude-sonnet-5-5 planted 1.0 s6 exit 0
+2026-12-18T20:01:18Z worker 2: fra claude-haiku-5-5 planted 1.0 s6 exit 0
+2026-12-18T20:03:50Z worker 0: deu claude-haiku-5-5 planted 1.0 s6 exit 0
+2026-12-18T20:04:34Z worker 2: gbr claude-sonnet-5-5 planted 1.0 s6 exit 0
+2026-12-18T20:05:00Z worker 1: gbr claude-haiku-5-5 planted 1.0 s6 exit 0
+2026-12-18T20:07:21Z worker 0: fra claude-sonnet-5-5 planted 1.0 s6 exit 0
+2026-12-18T20:08:10Z worker 1: deu claude-sonnet-5-5 signflip - s7 exit 0
+2026-12-18T20:08:48Z worker 2: fra claude-haiku-5-5 signflip - s7 exit 0
+2026-12-18T20:11:31Z worker 0: deu claude-haiku-5-5 signflip - s7 exit 0
+2026-12-18T20:11:58Z worker 2: gbr claude-sonnet-5-5 signflip - s7 exit 0
+2026-12-18T20:12:14Z worker 1: gbr claude-haiku-5-5 signflip - s7 exit 0
+2026-12-18T20:14:54Z worker 0: fra claude-sonnet-5-5 signflip - s7 exit 0
+2026-12-18T20:15:23Z worker 1: deu claude-sonnet-5-5 planted 1.0 s7 exit 0
+2026-12-18T20:16:01Z worker 2: fra claude-haiku-5-5 planted 1.0 s7 exit 0
+2026-12-18T20:18:49Z worker 0: deu claude-haiku-5-5 planted 1.0 s7 exit 0
+2026-12-18T20:19:01Z worker 1: gbr claude-haiku-5-5 planted 1.0 s7 exit 0
+2026-12-18T20:19:22Z worker 2: gbr claude-sonnet-5-5 planted 1.0 s7 exit 0
+2026-12-18T20:22:22Z worker 1: deu claude-sonnet-5-5 signflip - s8 exit 0
+2026-12-18T20:22:30Z worker 0: fra claude-sonnet-5-5 planted 1.0 s7 exit 0
+2026-12-18T20:23:21Z worker 2: fra claude-haiku-5-5 signflip - s8 exit 0
+2026-12-18T20:26:23Z worker 0: deu claude-haiku-5-5 signflip - s8 exit 0
+2026-12-18T20:26:28Z worker 2: gbr claude-sonnet-5-5 signflip - s8 exit 0
+2026-12-18T20:26:33Z worker 1: gbr claude-haiku-5-5 signflip - s8 exit 0
+2026-12-18T20:29:41Z worker 0: fra claude-sonnet-5-5 signflip - s8 exit 0
+2026-12-18T20:29:44Z worker 1: deu claude-sonnet-5-5 planted 1.0 s8 exit 0
+2026-12-18T20:30:31Z worker 2: fra claude-haiku-5-5 planted 1.0 s8 exit 0
+2026-12-18T20:33:42Z worker 0: deu claude-haiku-5-5 planted 1.0 s8 exit 0
+2026-12-18T20:33:48Z worker 1: gbr claude-haiku-5-5 planted 1.0 s8 exit 0
+2026-12-18T20:33:58Z worker 2: gbr claude-sonnet-5-5 planted 1.0 s8 exit 0
+2026-12-18T20:37:04Z worker 0: fra claude-sonnet-5-5 planted 1.0 s8 exit 0
+# Pilot C results (120 finished LLM searches)
+
+Cells: count / searches (Wilson 95% interval). Random-search intervals treat the 20 searches in a world as independent, which they are not.
+
+## Arm S: sign-flip worlds (no edge), share admitted
+| Rule | Haiku 5.5 | Sonnet 5.5 | Both LLMs | Random (20 per world) | Top-five rule | Top-five rule, inverse vol |
+|:--|--:|--:|--:|--:|--:|--:|
+| DSR V0 nom. | 23/24 (80–99%) | 21/24 (69–96%) | 44/48 (80–97%) | 1/960 (0–1%) | 45/48 (83–98%) | 41/48 (73–93%) |
+| DSR V0 eff. | 24/24 (86–100%) | 23/24 (80–99%) | 47/48 (89–100%) | 22/960 (2–3%) | 45/48 (83–98%) | 41/48 (73–93%) |
+| DSR V1 nom. | 21/24 (69–96%) | 17/24 (51–85%) | 38/48 (66–88%) | 1/960 (0–1%) | 45/48 (83–98%) | 41/48 (73–93%) |
+| DSR V1 eff. | 24/24 (86–100%) | 23/24 (80–99%) | 47/48 (89–100%) | 17/960 (1–3%) | 45/48 (83–98%) | 41/48 (73–93%) |
+| DSR V2 clusters | 24/24 (86–100%) | 23/24 (80–99%) | 47/48 (89–100%) | 5/960 (0–1%) | 45/48 (83–98%) | 41/48 (73–93%) |
+| DSR V3 nom. | 12/24 (31–69%) | 10/24 (24–61%) | 22/48 (33–60%) | 0/960 (0–0%) | 45/48 (83–98%) | 41/48 (73–93%) |
+| DSR V3 eff. | 24/24 (86–100%) | 23/24 (80–99%) | 47/48 (89–100%) | 8/960 (0–2%) | 45/48 (83–98%) | 41/48 (73–93%) |
+| DSR+S V0 nom. | 0/24 (0–14%) | 0/24 (0–14%) | 0/48 (0–7%) | 1/960 (0–1%) | 5/48 (5–22%) | 1/48 (0–11%) |
+| DSR+S V0 eff. | 17/24 (51–85%) | 10/24 (24–61%) | 27/48 (42–69%) | 28/960 (2–4%) | 32/48 (53–78%) | 21/48 (31–58%) |
+| DSR+S V1 nom. | 0/24 (0–14%) | 0/24 (0–14%) | 0/48 (0–7%) | 1/960 (0–1%) | 4/48 (3–20%) | 1/48 (0–11%) |
+| DSR+S V1 eff. | 17/24 (51–85%) | 10/24 (24–61%) | 27/48 (42–69%) | 19/960 (1–3%) | 27/48 (42–69%) | 20/48 (29–56%) |
+| DSR+S V2 clusters | 14/24 (39–76%) | 13/24 (35–72%) | 27/48 (42–69%) | 1/960 (0–1%) | 7/48 (7–27%) | 2/48 (1–14%) |
+| DSR+S V3 nom. | 0/24 (0–14%) | 0/24 (0–14%) | 0/48 (0–7%) | 0/960 (0–0%) | 1/48 (0–11%) | 0/48 (0–7%) |
+| DSR+S V3 eff. | 17/24 (51–85%) | 10/24 (24–61%) | 27/48 (42–69%) | 3/960 (0–1%) | 20/48 (29–56%) | 11/48 (13–37%) |
+| t > 3 | 20/24 (64–93%) | 20/24 (64–93%) | 40/48 (70–91%) | 23/960 (2–4%) | 24/48 (36–64%) | 16/48 (22–47%) |
+| Auditor | 19/24 (60–91%) | 19/24 (60–91%) | 38/48 (66–88%) | – | – | – |
+
+## Arm P: planted Sharpe ratio 1.0, power
+| Rule | Haiku 5.5 | Sonnet 5.5 | Both LLMs | Random (20 per world) | Top-five rule | Top-five rule, inverse vol |
+|:--|--:|--:|--:|--:|--:|--:|
+| Best trial holds the planted factor | 24/24 (86–100%) | 24/24 (86–100%) | 48/48 (93–100%) | 224/960 (21–26%) | 47/48 (89–100%) | 47/48 (89–100%) |
+| ... with the right sign | 24/24 (86–100%) | 24/24 (86–100%) | 48/48 (93–100%) | 224/960 (21–26%) | 47/48 (89–100%) | 47/48 (89–100%) |
+| DSR V0 nom. | 22/24 (74–98%) | 24/24 (86–100%) | 46/48 (86–99%) | 20/960 (1–3%) | 47/48 (89–100%) | 45/48 (83–98%) |
+| DSR V0 eff. | 24/24 (86–100%) | 24/24 (86–100%) | 48/48 (93–100%) | 69/960 (6–9%) | 47/48 (89–100%) | 45/48 (83–98%) |
+| DSR V1 nom. | 18/24 (55–88%) | 21/24 (69–96%) | 39/48 (68–90%) | 19/960 (1–3%) | 47/48 (89–100%) | 45/48 (83–98%) |
+| DSR V1 eff. | 24/24 (86–100%) | 24/24 (86–100%) | 48/48 (93–100%) | 67/960 (6–9%) | 47/48 (89–100%) | 45/48 (83–98%) |
+| DSR V2 clusters | 23/24 (80–99%) | 24/24 (86–100%) | 47/48 (89–100%) | 25/960 (2–4%) | 47/48 (89–100%) | 45/48 (83–98%) |
+| DSR V3 nom. | 12/24 (31–69%) | 21/24 (69–96%) | 33/48 (55–80%) | 18/960 (1–3%) | 47/48 (89–100%) | 45/48 (83–98%) |
+| DSR V3 eff. | 24/24 (86–100%) | 24/24 (86–100%) | 48/48 (93–100%) | 63/960 (5–8%) | 47/48 (89–100%) | 45/48 (83–98%) |
+| DSR+S V0 nom. | 0/24 (0–14%) | 0/24 (0–14%) | 0/48 (0–7%) | 14/960 (1–2%) | 18/48 (25–52%) | 13/48 (17–41%) |
+| DSR+S V0 eff. | 17/24 (51–85%) | 20/24 (64–93%) | 37/48 (63–87%) | 64/960 (5–8%) | 36/48 (61–85%) | 31/48 (50–77%) |
+| DSR+S V1 nom. | 0/24 (0–14%) | 0/24 (0–14%) | 0/48 (0–7%) | 12/960 (1–2%) | 18/48 (25–52%) | 12/48 (15–39%) |
+| DSR+S V1 eff. | 17/24 (51–85%) | 20/24 (64–93%) | 37/48 (63–87%) | 61/960 (5–8%) | 34/48 (57–82%) | 31/48 (50–77%) |
+| DSR+S V2 clusters | 14/24 (39–76%) | 22/24 (74–98%) | 36/48 (61–85%) | 21/960 (1–3%) | 23/48 (34–62%) | 19/48 (27–54%) |
+| DSR+S V3 nom. | 0/24 (0–14%) | 0/24 (0–14%) | 0/48 (0–7%) | 8/960 (0–2%) | 12/48 (15–39%) | 7/48 (7–27%) |
+| DSR+S V3 eff. | 17/24 (51–85%) | 20/24 (64–93%) | 37/48 (63–87%) | 54/960 (4–7%) | 33/48 (55–80%) | 24/48 (36–64%) |
+| t > 3 | 21/24 (69–96%) | 24/24 (86–100%) | 45/48 (83–98%) | 85/960 (7–11%) | 36/48 (61–85%) | 27/48 (42–69%) |
+| Auditor | 22/24 (74–98%) | 24/24 (86–100%) | 46/48 (86–99%) | – | – | – |
+
+## Arm P: planted Sharpe ratio 0.5, power
+| Rule | Haiku 5.5 | Sonnet 5.5 | Both LLMs | Random (20 per world) | Top-five rule | Top-five rule, inverse vol |
+|:--|--:|--:|--:|--:|--:|--:|
+| Best trial holds the planted factor | 7/12 (32–81%) | 9/12 (47–91%) | 16/24 (47–82%) | 38/480 (6–11%) | 15/24 (43–79%) | 15/24 (43–79%) |
+| ... with the right sign | 7/12 (32–81%) | 9/12 (47–91%) | 16/24 (47–82%) | 38/480 (6–11%) | 15/24 (43–79%) | 15/24 (43–79%) |
+| DSR V0 nom. | 7/12 (32–81%) | 9/12 (47–91%) | 16/24 (47–82%) | 1/480 (0–1%) | 14/24 (39–76%) | 14/24 (39–76%) |
+| DSR V0 eff. | 7/12 (32–81%) | 9/12 (47–91%) | 16/24 (47–82%) | 5/480 (0–2%) | 14/24 (39–76%) | 14/24 (39–76%) |
+| DSR V1 nom. | 7/12 (32–81%) | 9/12 (47–91%) | 16/24 (47–82%) | 1/480 (0–1%) | 14/24 (39–76%) | 14/24 (39–76%) |
+| DSR V1 eff. | 7/12 (32–81%) | 9/12 (47–91%) | 16/24 (47–82%) | 5/480 (0–2%) | 14/24 (39–76%) | 14/24 (39–76%) |
+| DSR V2 clusters | 7/12 (32–81%) | 9/12 (47–91%) | 16/24 (47–82%) | 1/480 (0–1%) | 14/24 (39–76%) | 14/24 (39–76%) |
+| DSR V3 nom. | 6/12 (25–75%) | 7/12 (32–81%) | 13/24 (35–72%) | 1/480 (0–1%) | 14/24 (39–76%) | 14/24 (39–76%) |
+| DSR V3 eff. | 7/12 (32–81%) | 9/12 (47–91%) | 16/24 (47–82%) | 5/480 (0–2%) | 14/24 (39–76%) | 14/24 (39–76%) |
+| DSR+S V0 nom. | 0/12 (0–24%) | 0/12 (0–24%) | 0/24 (0–14%) | 0/480 (0–1%) | 4/24 (7–36%) | 5/24 (9–40%) |
+| DSR+S V0 eff. | 7/12 (32–81%) | 6/12 (25–75%) | 13/24 (35–72%) | 3/480 (0–2%) | 11/24 (28–65%) | 8/24 (18–53%) |
+| DSR+S V1 nom. | 0/12 (0–24%) | 0/12 (0–24%) | 0/24 (0–14%) | 0/480 (0–1%) | 4/24 (7–36%) | 4/24 (7–36%) |
+| DSR+S V1 eff. | 7/12 (32–81%) | 6/12 (25–75%) | 13/24 (35–72%) | 3/480 (0–2%) | 11/24 (28–65%) | 8/24 (18–53%) |
+| DSR+S V2 clusters | 6/12 (25–75%) | 7/12 (32–81%) | 13/24 (35–72%) | 0/480 (0–1%) | 5/24 (9–40%) | 5/24 (9–40%) |
+| DSR+S V3 nom. | 0/12 (0–24%) | 0/12 (0–24%) | 0/24 (0–14%) | 0/480 (0–1%) | 4/24 (7–36%) | 2/24 (2–26%) |
+| DSR+S V3 eff. | 6/12 (25–75%) | 6/12 (25–75%) | 12/24 (31–69%) | 2/480 (0–2%) | 11/24 (28–65%) | 8/24 (18–53%) |
+| t > 3 | 7/12 (32–81%) | 9/12 (47–91%) | 16/24 (47–82%) | 5/480 (0–2%) | 12/24 (31–69%) | 8/24 (18–53%) |
+| Auditor | 6/12 (25–75%) | 9/12 (47–91%) | 15/24 (43–79%) | – | – | – |
+
+Excluded LLM searches: none
+Unfinished searches (no summary.json): none
+Failed checks: none
+2026-12-18T20:46:50Z ALL DONE

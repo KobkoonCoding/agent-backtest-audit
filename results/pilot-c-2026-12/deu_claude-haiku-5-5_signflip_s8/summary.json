@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 36,
+  "infra_failures": 0,
+  "distinct_strategies": 35,
+  "best_trial": 36,
+  "best_key": "-F004,+F015,+F036,-F063,+F144|inverse_vol|none",
+  "best_design_ir": 0.768,
+  "median_design_ir": 0.618,
+  "n_nominal": 36,
+  "n_effective": 1.22,
+  "best_t": 2.51,
+  "dsr_nominal": 0.9524,
+  "dsr_effective": 0.9948,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": false,
+  "n_with_screen": 184,
+  "n_effective_with_screen": 7.06,
+  "dsr_screen_nominal": 0.3103,
+  "dsr_screen_effective": 0.8433,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": false,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-haiku-5-5_signflip_s8",
+  "agent": "claude-haiku-5-5",
+  "market": "deu",
+  "world": "signflip",
+  "seed": 8,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5111008,
+    "mask_seed": 5111008,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": false,
+    "reason": "Best t=2.51 (single-test two-sided p\u22480.012) does not survive correction for 35 distinct adaptive trials (Bonferroni p\u22480.4). The top trials are near-duplicates, so the effective number of trials is lower, but not enough to reach 5%.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.013923999999999999,
+      "usage": 2,
+      "output_tokens": 600
+    }
+  }
+}

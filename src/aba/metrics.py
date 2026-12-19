@@ -3,10 +3,13 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
+from scipy.cluster.hierarchy import fcluster, linkage
+from scipy.spatial.distance import squareform
 from scipy.stats import kurtosis, norm, skew
 
 EULER = 0.5772156649
 MIN_OBS = 24
+CLUSTER_CUT = 0.5  # correlation distance sqrt((1 - rho) / 2) = 0.5 at rho = 0.5
 
 
 def sharpe(x: pd.Series) -> float:
@@ -43,6 +46,38 @@ def effective_trials(trial_returns: pd.DataFrame) -> float:
     corr = np.nan_to_num(usable.corr(min_periods=MIN_OBS).values)
     lam = np.clip(np.linalg.eigvalsh(corr), 0, None)
     return float(lam.sum() ** 2 / (lam ** 2).sum())
+
+
+def cluster_representatives(trial_returns: pd.DataFrame, cut: float = CLUSTER_CUT) -> list:
+    """One representative trial (the medoid) per cluster of correlated trials.
+
+    Average-linkage hierarchical clustering on the correlation distance sqrt((1 - rho) / 2), cut at
+    `cut` (in the spirit of Lopez de Prado and Lewis, 2019). Correlations as in effective_trials:
+    pairs with fewer than MIN_OBS common months count as uncorrelated.
+    """
+    usable = trial_returns.loc[:, trial_returns.count() >= MIN_OBS]
+    cols = list(usable.columns)
+    if len(cols) < 2:
+        return cols
+    corr = np.nan_to_num(usable.corr(min_periods=MIN_OBS).values)
+    np.fill_diagonal(corr, 1.0)
+    dist = np.sqrt(np.clip((1 - corr) / 2, 0, None))
+    labels = fcluster(linkage(squareform(dist, checks=False), "average"), t=cut, criterion="distance")
+    reps = []
+    for label in dict.fromkeys(labels):
+        members = np.flatnonzero(labels == label)
+        reps.append(cols[members[np.argmin(dist[np.ix_(members, members)].sum(axis=1))]])
+    return reps
+
+
+def wilson_interval(k: int, n: int, z: float = 1.959964) -> tuple[float, float]:
+    """Wilson score interval for a binomial share k/n (95% by default)."""
+    if n == 0:
+        return float("nan"), float("nan")
+    p = k / n
+    centre = (p + z ** 2 / (2 * n)) / (1 + z ** 2 / n)
+    half = z * np.sqrt(p * (1 - p) / n + z ** 2 / (4 * n ** 2)) / (1 + z ** 2 / n)
+    return float(max(centre - half, 0.0)), float(min(centre + half, 1.0))
 
 
 def expected_max_sr(n_trials: float, var_sr: float) -> float:

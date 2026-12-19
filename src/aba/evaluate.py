@@ -65,6 +65,14 @@ def admission(trials: pd.DataFrame, best: int) -> dict:
             "admit_t3": decide(t, 3.0)}
 
 
+def screen_series(design: pd.DataFrame) -> pd.DataFrame:
+    """Excess return of every factor in the table the agent sees, indexed by month t like a trial."""
+    screen = design.sub(benchmark(design), axis=0)
+    screen.index = range(1, len(screen) + 1)
+    screen.columns = [f"screen_{c}" for c in screen.columns]
+    return screen
+
+
 def screen_admission(trials: pd.DataFrame, best: int, design: pd.DataFrame) -> dict:
     """Diagnostic: also count the factor screen that the prompt shows to the agent.
 
@@ -73,10 +81,7 @@ def screen_admission(trials: pd.DataFrame, best: int, design: pd.DataFrame) -> d
     excess-return series are added to the trial set when computing the DSR.
     design: unmasked design-period panel of the search's world, in the order the agent saw it.
     """
-    screen = design.sub(benchmark(design), axis=0)
-    screen.index = range(1, len(screen) + 1)        # month index t, as in the trial series
-    screen.columns = [f"screen_{c}" for c in screen.columns]
-    both = pd.concat([trials, screen], axis=1)
+    both = pd.concat([trials, screen_series(design)], axis=1)
     srs = both.apply(metrics.sharpe).dropna()
     var_sr = float(srs.var())
     n_eff = metrics.effective_trials(both)
@@ -87,6 +92,54 @@ def screen_admission(trials: pd.DataFrame, best: int, design: pd.DataFrame) -> d
     return {"n_with_screen": len(srs), "n_effective_with_screen": round(n_eff, 2),
             "dsr_screen_nominal": round(dsr, 4), "dsr_screen_effective": round(dsr_eff, 4),
             "admit_dsr_screen_nominal": decide(dsr), "admit_dsr_screen_effective": decide(dsr_eff)}
+
+
+def deflation_inputs(trial_set: pd.DataFrame, months: int, floor_var: float | None,
+                     cut: float = metrics.CLUSTER_CUT) -> dict[str, tuple[float, float]]:
+    """(number of trials, variance of monthly Sharpe ratios) behind each DSR variant.
+
+    v0: the trials' own cross-trial variance (the rule in `admission`).
+    v1: v0 floored at floor_var, the variance of random-search trials in the same world.
+    v2: one representative per correlation cluster; N is the number of clusters.
+    v3: v0 floored at 1 / months, the null variance of a monthly Sharpe ratio over `months` months.
+    v0, v1 and v3 come with the nominal and with the effective number of trials. A single usable
+    trial has an effective count of 1 (where `admission` gives no decision).
+    """
+    srs = trial_set.apply(metrics.sharpe).dropna()
+    var = float(srs.var()) if len(srs) > 1 else 0.0
+    n_eff = metrics.effective_trials(trial_set)
+    if np.isnan(n_eff) and int((trial_set.count() >= metrics.MIN_OBS).sum()) == 1:
+        n_eff = 1.0
+    counts = {"nominal": float(len(srs)), "effective": max(n_eff, 1.0) if not np.isnan(n_eff) else np.nan}
+    floor = np.nan if floor_var is None else floor_var
+    variances = {"v0": var, "v1": max(var, floor) if not np.isnan(floor) else np.nan,
+                 "v3": max(var, 1.0 / months)}
+    out = {f"{v}_{c}": (n, s2) for v, s2 in variances.items() for c, n in counts.items()}
+    reps = metrics.cluster_representatives(trial_set[srs.index], cut)
+    out["v2_clusters"] = (float(len(reps)), float(srs[reps].var()) if len(reps) > 1 else 0.0)
+    return out
+
+
+def dsr_variants(trials: pd.DataFrame, best: int, floor_var: float | None = None,
+                 screen: pd.DataFrame | None = None, cut: float = metrics.CLUSTER_CUT) -> dict:
+    """DSR of the best trial under every variant, on the proposed trials and, if given, with the screen.
+
+    Returns {"months": T, "proposed": {variant: decision}, "with_screen": {...}}, where a decision is
+    {"n", "var_sr", "dsr", "admit"} and admit is None when an input is missing.
+    """
+    x = trials[best]
+    months = int(x.notna().sum())
+    sets = {"proposed": trials}
+    if screen is not None:
+        sets["with_screen"] = pd.concat([trials, screen], axis=1)
+    out: dict = {"months": months}
+    for name, trial_set in sets.items():
+        out[name] = {}
+        for variant, (n, var) in deflation_inputs(trial_set, months, floor_var, cut).items():
+            dsr = np.nan if np.isnan(n) or np.isnan(var) else metrics.deflated_sharpe(x, n, var)
+            out[name][variant] = {"n": n, "var_sr": var, "dsr": round(dsr, 4),
+                                  "admit": None if np.isnan(dsr) else bool(dsr > 0.95)}
+    return out
 
 
 def mask_check(records: list[dict], home: pd.DataFrame, mask: Mask, split: Split) -> bool:

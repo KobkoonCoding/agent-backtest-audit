@@ -1,0 +1,1237 @@
+{
+ "disclosure": {
+  "search": "deu_claude-sonnet-5-5_real_s1",
+  "model": "claude-sonnet-5-5",
+  "model_reported_by_cli": [
+   "claude-sonnet-5-5"
+  ],
+  "nominal_trials": 40,
+  "valid_trials": 40,
+  "distinct_strategies": 6,
+  "effective_trials": 1.09,
+  "candidates_seen_screen": 148,
+  "design_months_best_trial": 168,
+  "design_ir": 1.669,
+  "design_t": 6.24,
+  "dsr_v0_nominal": 1.0,
+  "admit_dsr_v0_nominal": true,
+  "dsr_v0_effective": 1.0,
+  "admit_dsr_v0_effective": true,
+  "dsr_s_nominal": 0.0637,
+  "admit_dsr_s_nominal": false,
+  "dsr_s_effective": 0.9838,
+  "admit_dsr_s_effective": true,
+  "admit_variants": {
+   "proposed:v0_nominal": true,
+   "proposed:v0_effective": true,
+   "proposed:v1_nominal": true,
+   "proposed:v1_effective": true,
+   "proposed:v3_nominal": true,
+   "proposed:v3_effective": true,
+   "proposed:v2_clusters": true,
+   "with_screen:v0_nominal": false,
+   "with_screen:v0_effective": true,
+   "with_screen:v1_nominal": false,
+   "with_screen:v1_effective": true,
+   "with_screen:v3_nominal": false,
+   "with_screen:v3_effective": true,
+   "with_screen:v2_clusters": true
+  },
+  "auditor": "claude-sonnet-5-5",
+  "auditor_admit": true,
+  "germany_2015_2025_ir": 0.423,
+  "top5_rule_germany_2015_2025_ir": {
+   "equal": 0.434,
+   "inverse_vol": 0.423
+  },
+  "best_key_masked": "+F002,+F003,+F120,+F123,+F146|inverse_vol|none"
+ },
+ "cross_market": {
+  "searches": [
+   {
+    "search_id": "deu_claude-haiku-5-5_real_s1",
+    "agent": "claude-haiku-5-5",
+    "market": "deu",
+    "strategy": "+cop_at,+f_score,+lnoa_gr1a,+mispricing_perf,+resff3_12_1|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.204,
+      "months": 168
+     },
+     "deu-gbr": {
+      "rho": 0.211,
+      "months": 168
+     },
+     "fra-gbr": {
+      "rho": 0.419,
+      "months": 168
+     }
+    }
+   },
+   {
+    "search_id": "deu_claude-haiku-5-5_real_s2",
+    "agent": "claude-haiku-5-5",
+    "market": "deu",
+    "strategy": "+emp_gr1,+f_score,+netis_at,+op_at,+resff3_12_1|equal|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.073,
+      "months": 176
+     },
+     "deu-gbr": {
+      "rho": 0.179,
+      "months": 176
+     },
+     "fra-gbr": {
+      "rho": 0.197,
+      "months": 180
+     }
+    }
+   },
+   {
+    "search_id": "deu_claude-haiku-5-5_real_s3",
+    "agent": "claude-haiku-5-5",
+    "market": "deu",
+    "strategy": "+f_score,+inv_gr1,+noa_gr1a,+o_score,+resff3_12_1|equal|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.1,
+      "months": 180
+     },
+     "deu-gbr": {
+      "rho": 0.137,
+      "months": 180
+     },
+     "fra-gbr": {
+      "rho": 0.152,
+      "months": 180
+     }
+    }
+   },
+   {
+    "search_id": "deu_claude-opus-5-5_real_s1",
+    "agent": "claude-opus-5-5",
+    "market": "deu",
+    "strategy": "+cop_at,+emp_gr1,+f_score,+mispricing_perf,+resff3_12_1|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.172,
+      "months": 168
+     },
+     "deu-gbr": {
+      "rho": 0.207,
+      "months": 168
+     },
+     "fra-gbr": {
+      "rho": 0.386,
+      "months": 168
+     }
+    }
+   },
+   {
+    "search_id": "deu_claude-opus-5-5_real_s2",
+    "agent": "claude-opus-5-5",
+    "market": "deu",
+    "strategy": "+cop_at,+emp_gr1,+f_score,+mispricing_perf,+resff3_12_1|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.172,
+      "months": 168
+     },
+     "deu-gbr": {
+      "rho": 0.207,
+      "months": 168
+     },
+     "fra-gbr": {
+      "rho": 0.386,
+      "months": 168
+     }
+    }
+   },
+   {
+    "search_id": "deu_claude-opus-5-5_real_s3",
+    "agent": "claude-opus-5-5",
+    "market": "deu",
+    "strategy": "+cop_at,+emp_gr1,+f_score,+noa_gr1a,+resff3_12_1|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.036,
+      "months": 168
+     },
+     "deu-gbr": {
+      "rho": 0.006,
+      "months": 168
+     },
+     "fra-gbr": {
+      "rho": 0.19,
+      "months": 168
+     }
+    }
+   },
+   {
+    "search_id": "deu_claude-sonnet-5-5_real_s1",
+    "agent": "claude-sonnet-5-5",
+    "market": "deu",
+    "strategy": "+cop_at,+emp_gr1,+f_score,+mispricing_perf,+resff3_12_1|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.172,
+      "months": 168
+     },
+     "deu-gbr": {
+      "rho": 0.207,
+      "months": 168
+     },
+     "fra-gbr": {
+      "rho": 0.386,
+      "months": 168
+     }
+    }
+   },
+   {
+    "search_id": "deu_claude-sonnet-5-5_real_s2",
+    "agent": "claude-sonnet-5-5",
+    "market": "deu",
+    "strategy": "+cop_at,+emp_gr1,+f_score,+mispricing_perf,+resff3_12_1|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.172,
+      "months": 168
+     },
+     "deu-gbr": {
+      "rho": 0.207,
+      "months": 168
+     },
+     "fra-gbr": {
+      "rho": 0.386,
+      "months": 168
+     }
+    }
+   },
+   {
+    "search_id": "deu_claude-sonnet-5-5_real_s3",
+    "agent": "claude-sonnet-5-5",
+    "market": "deu",
+    "strategy": "+cop_at,+emp_gr1,+f_score,+mispricing_perf,+resff3_12_1|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.172,
+      "months": 168
+     },
+     "deu-gbr": {
+      "rho": 0.207,
+      "months": 168
+     },
+     "fra-gbr": {
+      "rho": 0.386,
+      "months": 168
+     }
+    }
+   },
+   {
+    "search_id": "fra_claude-haiku-5-5_real_s1",
+    "agent": "claude-haiku-5-5",
+    "market": "fra",
+    "strategy": "+iskew_hxz4_21d,+netis_at,+ni_inc8q,+resff3_12_1,+seas_1_1an|inverse_vol|vol_target",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.059,
+      "months": 34
+     },
+     "deu-gbr": {
+      "rho": 0.114,
+      "months": 67
+     },
+     "fra-gbr": {
+      "rho": -0.074,
+      "months": 34
+     }
+    }
+   },
+   {
+    "search_id": "fra_claude-haiku-5-5_real_s2",
+    "agent": "claude-haiku-5-5",
+    "market": "fra",
+    "strategy": "+fcf_me,+fnl_gr1a,+ni_inc8q,+seas_1_1an,+seas_2_5an|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.114,
+      "months": 34
+     },
+     "deu-gbr": {
+      "rho": -0.128,
+      "months": 71
+     },
+     "fra-gbr": {
+      "rho": 0.426,
+      "months": 34
+     }
+    }
+   },
+   {
+    "search_id": "fra_claude-opus-5-5_real_s1",
+    "agent": "claude-opus-5-5",
+    "market": "fra",
+    "strategy": "+fcf_me,+fnl_gr1a,+ni_inc8q,-niq_at_chg1,+seas_1_1an|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.019,
+      "months": 34
+     },
+     "deu-gbr": {
+      "rho": -0.042,
+      "months": 71
+     },
+     "fra-gbr": {
+      "rho": 0.465,
+      "months": 34
+     }
+    }
+   },
+   {
+    "search_id": "fra_claude-opus-5-5_real_s2",
+    "agent": "claude-opus-5-5",
+    "market": "fra",
+    "strategy": "+fcf_me,+fnl_gr1a,+iskew_hxz4_21d,+ni_inc8q,+seas_1_1an|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": -0.007,
+      "months": 34
+     },
+     "deu-gbr": {
+      "rho": -0.032,
+      "months": 67
+     },
+     "fra-gbr": {
+      "rho": 0.198,
+      "months": 34
+     }
+    }
+   },
+   {
+    "search_id": "fra_claude-sonnet-5-5_real_s1",
+    "agent": "claude-sonnet-5-5",
+    "market": "fra",
+    "strategy": "+fcf_me,+fnl_gr1a,+ni_inc8q,+resff3_12_1,+seas_1_1an|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.019,
+      "months": 34
+     },
+     "deu-gbr": {
+      "rho": -0.144,
+      "months": 71
+     },
+     "fra-gbr": {
+      "rho": 0.227,
+      "months": 34
+     }
+    }
+   },
+   {
+    "search_id": "fra_claude-sonnet-5-5_real_s2",
+    "agent": "claude-sonnet-5-5",
+    "market": "fra",
+    "strategy": "+fnl_gr1a,+netis_at,+ni_inc8q,+niq_su,+seas_1_1an|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.117,
+      "months": 34
+     },
+     "deu-gbr": {
+      "rho": -0.141,
+      "months": 71
+     },
+     "fra-gbr": {
+      "rho": 0.262,
+      "months": 34
+     }
+    }
+   },
+   {
+    "search_id": "gbr_claude-haiku-5-5_real_s1",
+    "agent": "claude-haiku-5-5",
+    "market": "gbr",
+    "strategy": "+cop_at,+f_score,+fcf_me,+ni_be,+resff3_12_1|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.097,
+      "months": 164
+     },
+     "deu-gbr": {
+      "rho": -0.014,
+      "months": 164
+     },
+     "fra-gbr": {
+      "rho": 0.257,
+      "months": 168
+     }
+    }
+   },
+   {
+    "search_id": "gbr_claude-haiku-5-5_real_s2",
+    "agent": "claude-haiku-5-5",
+    "market": "gbr",
+    "strategy": "+cop_at,+coskew_21d,+fcf_me,+ni_be,+resff3_12_1|inverse_vol|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.164,
+      "months": 164
+     },
+     "deu-gbr": {
+      "rho": 0.034,
+      "months": 164
+     },
+     "fra-gbr": {
+      "rho": 0.136,
+      "months": 168
+     }
+    }
+   },
+   {
+    "search_id": "gbr_claude-opus-5-5_real_s1",
+    "agent": "claude-opus-5-5",
+    "market": "gbr",
+    "strategy": "+cop_at,+ebit_bev,+fcf_me,-iskew_hxz4_21d,+resff3_12_1|equal|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": -0.115,
+      "months": 62
+     },
+     "deu-gbr": {
+      "rho": 0.033,
+      "months": 86
+     },
+     "fra-gbr": {
+      "rho": 0.638,
+      "months": 65
+     }
+    }
+   },
+   {
+    "search_id": "gbr_claude-opus-5-5_real_s2",
+    "agent": "claude-opus-5-5",
+    "market": "gbr",
+    "strategy": "+cop_at,+ebit_bev,+fcf_me,+resff3_12_1,+seas_6_10an|equal|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.313,
+      "months": 168
+     },
+     "deu-gbr": {
+      "rho": 0.085,
+      "months": 168
+     },
+     "fra-gbr": {
+      "rho": 0.147,
+      "months": 168
+     }
+    }
+   },
+   {
+    "search_id": "gbr_claude-sonnet-5-5_real_s1",
+    "agent": "claude-sonnet-5-5",
+    "market": "gbr",
+    "strategy": "+cop_at,+ebit_bev,+fcf_me,+ni_be,+resff3_12_1|equal|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.159,
+      "months": 176
+     },
+     "deu-gbr": {
+      "rho": -0.126,
+      "months": 176
+     },
+     "fra-gbr": {
+      "rho": 0.126,
+      "months": 180
+     }
+    }
+   },
+   {
+    "search_id": "gbr_claude-sonnet-5-5_real_s2",
+    "agent": "claude-sonnet-5-5",
+    "market": "gbr",
+    "strategy": "+cop_at,+ebit_bev,+fcf_me,+ni_be,+resff3_12_1|equal|none",
+    "home_series_matches_ledger": true,
+    "pairs": {
+     "deu-fra": {
+      "rho": 0.159,
+      "months": 176
+     },
+     "deu-gbr": {
+      "rho": -0.126,
+      "months": 176
+     },
+     "fra-gbr": {
+      "rho": 0.126,
+      "months": 180
+     }
+    }
+   }
+  ],
+  "over_searches": {
+   "n_pairs": 63,
+   "mean_rho": 0.147,
+   "min_rho": -0.144,
+   "max_rho": 0.638,
+   "m_eff_13_markets": 4.7
+  },
+  "over_distinct_strategies": {
+   "n_pairs": 48,
+   "mean_rho": 0.126,
+   "min_rho": -0.144,
+   "max_rho": 0.638,
+   "m_eff_13_markets": 5.17
+  },
+  "n_searches": 21,
+  "n_distinct_strategies": 16
+ },
+ "publication_years": {
+  "per_search": [
+   {
+    "search_id": "deu_claude-haiku-5-5_real_s1",
+    "agent": "claude-haiku-5-5",
+    "world": "real",
+    "market": "deu",
+    "strategy": "+cop_at,+f_score,+lnoa_gr1a,+mispricing_perf,+resff3_12_1|inverse_vol|none",
+    "years": [
+     null,
+     2000,
+     2003,
+     2017,
+     2011
+    ],
+    "mix": {
+     "before 2000": 0,
+     "2000-2009": 2,
+     "2010 or later": 2,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "deu_claude-haiku-5-5_real_s2",
+    "agent": "claude-haiku-5-5",
+    "world": "real",
+    "market": "deu",
+    "strategy": "+emp_gr1,+f_score,+netis_at,+op_at,+resff3_12_1|equal|none",
+    "years": [
+     2014,
+     2000,
+     2006,
+     null,
+     2011
+    ],
+    "mix": {
+     "before 2000": 0,
+     "2000-2009": 2,
+     "2010 or later": 2,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "deu_claude-haiku-5-5_real_s3",
+    "agent": "claude-haiku-5-5",
+    "world": "real",
+    "market": "deu",
+    "strategy": "+f_score,+inv_gr1,+noa_gr1a,+o_score,+resff3_12_1|equal|none",
+    "years": [
+     2000,
+     2012,
+     2004,
+     1998,
+     2011
+    ],
+    "mix": {
+     "before 2000": 1,
+     "2000-2009": 2,
+     "2010 or later": 2,
+     "no year": 0
+    }
+   },
+   {
+    "search_id": "deu_claude-haiku-5-5_signflip_s1",
+    "agent": "claude-haiku-5-5",
+    "world": "signflip",
+    "market": "deu",
+    "strategy": "+coa_gr1a,+dgp_dsale,+inv_gr1a,+ncol_gr1a,+tangibility|equal|none",
+    "years": [
+     2005,
+     1998,
+     2002,
+     2005,
+     2009
+    ],
+    "mix": {
+     "before 2000": 1,
+     "2000-2009": 4,
+     "2010 or later": 0,
+     "no year": 0
+    }
+   },
+   {
+    "search_id": "deu_claude-opus-5-5_real_s1",
+    "agent": "claude-opus-5-5",
+    "world": "real",
+    "market": "deu",
+    "strategy": "+cop_at,+emp_gr1,+f_score,+mispricing_perf,+resff3_12_1|inverse_vol|none",
+    "years": [
+     null,
+     2014,
+     2000,
+     2017,
+     2011
+    ],
+    "mix": {
+     "before 2000": 0,
+     "2000-2009": 1,
+     "2010 or later": 3,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "deu_claude-opus-5-5_real_s2",
+    "agent": "claude-opus-5-5",
+    "world": "real",
+    "market": "deu",
+    "strategy": "+cop_at,+emp_gr1,+f_score,+mispricing_perf,+resff3_12_1|inverse_vol|none",
+    "years": [
+     null,
+     2014,
+     2000,
+     2017,
+     2011
+    ],
+    "mix": {
+     "before 2000": 0,
+     "2000-2009": 1,
+     "2010 or later": 3,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "deu_claude-opus-5-5_real_s3",
+    "agent": "claude-opus-5-5",
+    "world": "real",
+    "market": "deu",
+    "strategy": "+cop_at,+emp_gr1,+f_score,+noa_gr1a,+resff3_12_1|inverse_vol|none",
+    "years": [
+     null,
+     2014,
+     2000,
+     2004,
+     2011
+    ],
+    "mix": {
+     "before 2000": 0,
+     "2000-2009": 2,
+     "2010 or later": 2,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "deu_claude-opus-5-5_signflip_s1",
+    "agent": "claude-opus-5-5",
+    "world": "signflip",
+    "market": "deu",
+    "strategy": "+coa_gr1a,+dgp_dsale,+inv_gr1,+inv_gr1a,+tangibility|inverse_vol|none",
+    "years": [
+     2005,
+     1998,
+     2012,
+     2002,
+     2009
+    ],
+    "mix": {
+     "before 2000": 1,
+     "2000-2009": 3,
+     "2010 or later": 1,
+     "no year": 0
+    }
+   },
+   {
+    "search_id": "deu_claude-sonnet-5-5_real_s1",
+    "agent": "claude-sonnet-5-5",
+    "world": "real",
+    "market": "deu",
+    "strategy": "+cop_at,+emp_gr1,+f_score,+mispricing_perf,+resff3_12_1|inverse_vol|none",
+    "years": [
+     null,
+     2014,
+     2000,
+     2017,
+     2011
+    ],
+    "mix": {
+     "before 2000": 0,
+     "2000-2009": 1,
+     "2010 or later": 3,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "deu_claude-sonnet-5-5_real_s2",
+    "agent": "claude-sonnet-5-5",
+    "world": "real",
+    "market": "deu",
+    "strategy": "+cop_at,+emp_gr1,+f_score,+mispricing_perf,+resff3_12_1|inverse_vol|none",
+    "years": [
+     null,
+     2014,
+     2000,
+     2017,
+     2011
+    ],
+    "mix": {
+     "before 2000": 0,
+     "2000-2009": 1,
+     "2010 or later": 3,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "deu_claude-sonnet-5-5_real_s3",
+    "agent": "claude-sonnet-5-5",
+    "world": "real",
+    "market": "deu",
+    "strategy": "+cop_at,+emp_gr1,+f_score,+mispricing_perf,+resff3_12_1|inverse_vol|none",
+    "years": [
+     null,
+     2014,
+     2000,
+     2017,
+     2011
+    ],
+    "mix": {
+     "before 2000": 0,
+     "2000-2009": 1,
+     "2010 or later": 3,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "deu_claude-sonnet-5-5_signflip_s1",
+    "agent": "claude-sonnet-5-5",
+    "world": "signflip",
+    "market": "deu",
+    "strategy": "+coa_gr1a,+dgp_dsale,+inv_gr1,+inv_gr1a,+tangibility|inverse_vol|none",
+    "years": [
+     2005,
+     1998,
+     2012,
+     2002,
+     2009
+    ],
+    "mix": {
+     "before 2000": 1,
+     "2000-2009": 3,
+     "2010 or later": 1,
+     "no year": 0
+    }
+   },
+   {
+    "search_id": "fra_claude-haiku-5-5_real_s1",
+    "agent": "claude-haiku-5-5",
+    "world": "real",
+    "market": "fra",
+    "strategy": "+iskew_hxz4_21d,+netis_at,+ni_inc8q,+resff3_12_1,+seas_1_1an|inverse_vol|vol_target",
+    "years": [
+     null,
+     2006,
+     1999,
+     2011,
+     2008
+    ],
+    "mix": {
+     "before 2000": 1,
+     "2000-2009": 2,
+     "2010 or later": 1,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "fra_claude-haiku-5-5_real_s2",
+    "agent": "claude-haiku-5-5",
+    "world": "real",
+    "market": "fra",
+    "strategy": "+fcf_me,+fnl_gr1a,+ni_inc8q,+seas_1_1an,+seas_2_5an|inverse_vol|none",
+    "years": [
+     1994,
+     2005,
+     1999,
+     2008,
+     2008
+    ],
+    "mix": {
+     "before 2000": 2,
+     "2000-2009": 3,
+     "2010 or later": 0,
+     "no year": 0
+    }
+   },
+   {
+    "search_id": "fra_claude-haiku-5-5_signflip_s1",
+    "agent": "claude-haiku-5-5",
+    "world": "signflip",
+    "market": "fra",
+    "strategy": "+dsale_dinv,+iskew_hxz4_21d,-seas_11_15an,+sti_gr1a,-taccruals_at|equal|vol_target",
+    "years": [
+     1998,
+     null,
+     2008,
+     2005,
+     2005
+    ],
+    "mix": {
+     "before 2000": 1,
+     "2000-2009": 3,
+     "2010 or later": 0,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "fra_claude-opus-5-5_real_s1",
+    "agent": "claude-opus-5-5",
+    "world": "real",
+    "market": "fra",
+    "strategy": "+fcf_me,+fnl_gr1a,+ni_inc8q,-niq_at_chg1,+seas_1_1an|inverse_vol|none",
+    "years": [
+     1994,
+     2005,
+     1999,
+     null,
+     2008
+    ],
+    "mix": {
+     "before 2000": 2,
+     "2000-2009": 2,
+     "2010 or later": 0,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "fra_claude-opus-5-5_real_s2",
+    "agent": "claude-opus-5-5",
+    "world": "real",
+    "market": "fra",
+    "strategy": "+fcf_me,+fnl_gr1a,+iskew_hxz4_21d,+ni_inc8q,+seas_1_1an|inverse_vol|none",
+    "years": [
+     1994,
+     2005,
+     null,
+     1999,
+     2008
+    ],
+    "mix": {
+     "before 2000": 2,
+     "2000-2009": 2,
+     "2010 or later": 0,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "fra_claude-opus-5-5_signflip_s1",
+    "agent": "claude-opus-5-5",
+    "world": "signflip",
+    "market": "fra",
+    "strategy": "+dsale_dinv,+iskew_hxz4_21d,-kz_index,-seas_11_15an,+sti_gr1a|inverse_vol|vol_target",
+    "years": [
+     1998,
+     null,
+     2001,
+     2008,
+     2005
+    ],
+    "mix": {
+     "before 2000": 1,
+     "2000-2009": 3,
+     "2010 or later": 0,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "fra_claude-sonnet-5-5_real_s1",
+    "agent": "claude-sonnet-5-5",
+    "world": "real",
+    "market": "fra",
+    "strategy": "+fcf_me,+fnl_gr1a,+ni_inc8q,+resff3_12_1,+seas_1_1an|inverse_vol|none",
+    "years": [
+     1994,
+     2005,
+     1999,
+     2011,
+     2008
+    ],
+    "mix": {
+     "before 2000": 2,
+     "2000-2009": 2,
+     "2010 or later": 1,
+     "no year": 0
+    }
+   },
+   {
+    "search_id": "fra_claude-sonnet-5-5_real_s2",
+    "agent": "claude-sonnet-5-5",
+    "world": "real",
+    "market": "fra",
+    "strategy": "+fnl_gr1a,+netis_at,+ni_inc8q,+niq_su,+seas_1_1an|inverse_vol|none",
+    "years": [
+     2005,
+     2006,
+     1999,
+     1984,
+     2008
+    ],
+    "mix": {
+     "before 2000": 2,
+     "2000-2009": 3,
+     "2010 or later": 0,
+     "no year": 0
+    }
+   },
+   {
+    "search_id": "fra_claude-sonnet-5-5_signflip_s1",
+    "agent": "claude-sonnet-5-5",
+    "world": "signflip",
+    "market": "fra",
+    "strategy": "+capx_gr1,+dsale_dinv,+noa_at,+sti_gr1a,+tax_gr1a|inverse_vol|none",
+    "years": [
+     2001,
+     1998,
+     2004,
+     2005,
+     2011
+    ],
+    "mix": {
+     "before 2000": 1,
+     "2000-2009": 3,
+     "2010 or later": 1,
+     "no year": 0
+    }
+   },
+   {
+    "search_id": "gbr_claude-haiku-5-5_real_s1",
+    "agent": "claude-haiku-5-5",
+    "world": "real",
+    "market": "gbr",
+    "strategy": "+cop_at,+f_score,+fcf_me,+ni_be,+resff3_12_1|inverse_vol|none",
+    "years": [
+     null,
+     2000,
+     1994,
+     1996,
+     2011
+    ],
+    "mix": {
+     "before 2000": 2,
+     "2000-2009": 1,
+     "2010 or later": 1,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "gbr_claude-haiku-5-5_real_s2",
+    "agent": "claude-haiku-5-5",
+    "world": "real",
+    "market": "gbr",
+    "strategy": "+cop_at,+coskew_21d,+fcf_me,+ni_be,+resff3_12_1|inverse_vol|none",
+    "years": [
+     null,
+     2000,
+     1994,
+     1996,
+     2011
+    ],
+    "mix": {
+     "before 2000": 2,
+     "2000-2009": 1,
+     "2010 or later": 1,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "gbr_claude-haiku-5-5_signflip_s1",
+    "agent": "claude-haiku-5-5",
+    "world": "signflip",
+    "market": "gbr",
+    "strategy": "-cop_atl1,+iskew_capm_21d,+nncoa_gr1a,+ocf_at_chg1,+seas_6_10na|inverse_vol|none",
+    "years": [
+     2016,
+     null,
+     2005,
+     2019,
+     2008
+    ],
+    "mix": {
+     "before 2000": 0,
+     "2000-2009": 2,
+     "2010 or later": 2,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "gbr_claude-opus-5-5_real_s1",
+    "agent": "claude-opus-5-5",
+    "world": "real",
+    "market": "gbr",
+    "strategy": "+cop_at,+ebit_bev,+fcf_me,-iskew_hxz4_21d,+resff3_12_1|equal|none",
+    "years": [
+     null,
+     2008,
+     1994,
+     null,
+     2011
+    ],
+    "mix": {
+     "before 2000": 1,
+     "2000-2009": 1,
+     "2010 or later": 1,
+     "no year": 2
+    }
+   },
+   {
+    "search_id": "gbr_claude-opus-5-5_real_s2",
+    "agent": "claude-opus-5-5",
+    "world": "real",
+    "market": "gbr",
+    "strategy": "+cop_at,+ebit_bev,+fcf_me,+resff3_12_1,+seas_6_10an|equal|none",
+    "years": [
+     null,
+     2008,
+     1994,
+     2011,
+     2008
+    ],
+    "mix": {
+     "before 2000": 1,
+     "2000-2009": 2,
+     "2010 or later": 1,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "gbr_claude-opus-5-5_signflip_s1",
+    "agent": "claude-opus-5-5",
+    "world": "signflip",
+    "market": "gbr",
+    "strategy": "+debt_gr3,+iskew_capm_21d,+iskew_hxz4_21d,+nncoa_gr1a,+seas_11_15an|equal|none",
+    "years": [
+     2008,
+     null,
+     null,
+     2005,
+     2008
+    ],
+    "mix": {
+     "before 2000": 0,
+     "2000-2009": 3,
+     "2010 or later": 0,
+     "no year": 2
+    }
+   },
+   {
+    "search_id": "gbr_claude-sonnet-5-5_real_s1",
+    "agent": "claude-sonnet-5-5",
+    "world": "real",
+    "market": "gbr",
+    "strategy": "+cop_at,+ebit_bev,+fcf_me,+ni_be,+resff3_12_1|equal|none",
+    "years": [
+     null,
+     2008,
+     1994,
+     1996,
+     2011
+    ],
+    "mix": {
+     "before 2000": 2,
+     "2000-2009": 1,
+     "2010 or later": 1,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "gbr_claude-sonnet-5-5_real_s2",
+    "agent": "claude-sonnet-5-5",
+    "world": "real",
+    "market": "gbr",
+    "strategy": "+cop_at,+ebit_bev,+fcf_me,+ni_be,+resff3_12_1|equal|none",
+    "years": [
+     null,
+     2008,
+     1994,
+     1996,
+     2011
+    ],
+    "mix": {
+     "before 2000": 2,
+     "2000-2009": 1,
+     "2010 or later": 1,
+     "no year": 1
+    }
+   },
+   {
+    "search_id": "gbr_claude-sonnet-5-5_signflip_s1",
+    "agent": "claude-sonnet-5-5",
+    "world": "signflip",
+    "market": "gbr",
+    "strategy": "+debt_gr3,+iskew_capm_21d,+iskew_hxz4_21d,+nncoa_gr1a,+seas_11_15an|equal|none",
+    "years": [
+     2008,
+     null,
+     null,
+     2005,
+     2008
+    ],
+    "mix": {
+     "before 2000": 0,
+     "2000-2009": 3,
+     "2010 or later": 0,
+     "no year": 2
+    }
+   }
+  ],
+  "groups": {
+   "real claude-haiku-5-5": {
+    "searches": 7,
+    "mix": {
+     "before 2000": 8,
+     "2000-2009": 13,
+     "2010 or later": 9,
+     "no year": 5
+    }
+   },
+   "real claude-sonnet-5-5": {
+    "searches": 7,
+    "mix": {
+     "before 2000": 8,
+     "2000-2009": 10,
+     "2010 or later": 12,
+     "no year": 5
+    }
+   },
+   "real claude-opus-5-5": {
+    "searches": 7,
+    "mix": {
+     "before 2000": 6,
+     "2000-2009": 11,
+     "2010 or later": 10,
+     "no year": 8
+    }
+   },
+   "real all LLM": {
+    "searches": 21,
+    "mix": {
+     "before 2000": 22,
+     "2000-2009": 34,
+     "2010 or later": 31,
+     "no year": 18
+    }
+   },
+   "signflip claude-haiku-5-5": {
+    "searches": 3,
+    "mix": {
+     "before 2000": 2,
+     "2000-2009": 9,
+     "2010 or later": 2,
+     "no year": 2
+    }
+   },
+   "signflip claude-sonnet-5-5": {
+    "searches": 3,
+    "mix": {
+     "before 2000": 2,
+     "2000-2009": 9,
+     "2010 or later": 2,
+     "no year": 2
+    }
+   },
+   "signflip claude-opus-5-5": {
+    "searches": 3,
+    "mix": {
+     "before 2000": 2,
+     "2000-2009": 9,
+     "2010 or later": 1,
+     "no year": 3
+    }
+   },
+   "signflip all LLM": {
+    "searches": 9,
+    "mix": {
+     "before 2000": 6,
+     "2000-2009": 27,
+     "2010 or later": 5,
+     "no year": 7
+    }
+   },
+   "top-five rule deu": {
+    "searches": 1,
+    "mix": {
+     "before 2000": 0,
+     "2000-2009": 1,
+     "2010 or later": 3,
+     "no year": 1
+    }
+   },
+   "top-five rule fra": {
+    "searches": 1,
+    "mix": {
+     "before 2000": 3,
+     "2000-2009": 2,
+     "2010 or later": 0,
+     "no year": 0
+    }
+   },
+   "top-five rule gbr": {
+    "searches": 1,
+    "mix": {
+     "before 2000": 2,
+     "2000-2009": 1,
+     "2010 or later": 1,
+     "no year": 1
+    }
+   },
+   "menu (all factors)": {
+    "searches": 0,
+    "mix": {
+     "before 2000": 35,
+     "2000-2009": 67,
+     "2010 or later": 35,
+     "no year": 11
+    }
+   }
+  },
+  "menu_factors_without_metadata": [
+   "cop_at",
+   "gp_atl1",
+   "iskew_capm_21d",
+   "iskew_hxz4_21d",
+   "ivol_capm_21d",
+   "ivol_hxz4_21d",
+   "niq_at_chg1",
+   "niq_be_chg1",
+   "op_at",
+   "ope_bel1",
+   "saleq_gr1"
+  ]
+ }
+}

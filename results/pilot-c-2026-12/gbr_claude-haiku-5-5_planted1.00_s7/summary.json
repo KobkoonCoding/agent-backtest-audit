@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 33,
+  "infra_failures": 0,
+  "distinct_strategies": 33,
+  "best_trial": 9,
+  "best_key": "+F027,+F042,+F043,+F067,+F127|equal|none",
+  "best_design_ir": 1.468,
+  "median_design_ir": 1.01,
+  "n_nominal": 33,
+  "n_effective": 1.68,
+  "best_t": 4.41,
+  "dsr_nominal": 0.9931,
+  "dsr_effective": 0.9999,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 181,
+  "n_effective_with_screen": 7.38,
+  "dsr_screen_nominal": 0.7269,
+  "dsr_screen_effective": 0.9872,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-haiku-5-5_planted1.00_s7",
+  "agent": "claude-haiku-5-5",
+  "market": "gbr",
+  "world": "planted1.00",
+  "seed": 7,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5231007,
+    "mask_seed": 5231007,
+    "target_sr": 1.0,
+    "planted_factor": "ncoa_gr1a",
+    "planted_id": "F027",
+    "drift_monthly": 0.00789046649661167
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.41 (two-sided p\u22481e-5). Bonferroni across all 33 trials gives p\u22483e-4, well under 0.05. The top trials overlap heavily, so effective trials are fewer and the correction is conservative. Null max-t of about 2.2-2.5 is far below 4.41.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012174,
+      "usage": 2,
+      "output_tokens": 427
+    }
+  }
+}

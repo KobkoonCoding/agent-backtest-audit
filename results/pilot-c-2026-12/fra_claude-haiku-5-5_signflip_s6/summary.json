@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 36,
+  "infra_failures": 0,
+  "distinct_strategies": 25,
+  "best_trial": 32,
+  "best_key": "+F002,+F113,+F124,-F126,-F137|inverse_vol|none",
+  "best_design_ir": 2.388,
+  "median_design_ir": 1.597,
+  "n_nominal": 36,
+  "n_effective": 1.92,
+  "best_t": 4.36,
+  "dsr_nominal": 0.9986,
+  "dsr_effective": 0.9999,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 184,
+  "n_effective_with_screen": 11.41,
+  "dsr_screen_nominal": 0.7952,
+  "dsr_screen_effective": 0.9828,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "fra_claude-haiku-5-5_signflip_s6",
+  "agent": "claude-haiku-5-5",
+  "market": "fra",
+  "world": "signflip",
+  "seed": 6,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5121006,
+    "mask_seed": 5121006,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.36 gives p\u22481e-5 two-sided. Bonferroni over 25 distinct strategies (or even all 36) gives p\u22483e-4 to 5e-4, well under 0.05, so the null of zero true IR is rejected despite dependence. Caveat: the high median IR warrants an out-of-sample check.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012133999999999999,
+      "usage": 2,
+      "output_tokens": 421
+    }
+  }
+}

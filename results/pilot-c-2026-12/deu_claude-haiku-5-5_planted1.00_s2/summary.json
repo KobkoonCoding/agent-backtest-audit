@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 29,
+  "infra_failures": 0,
+  "distinct_strategies": 26,
+  "best_trial": 25,
+  "best_key": "-F036,+F097,+F116,+F136,+F145|equal|none",
+  "best_design_ir": 1.851,
+  "median_design_ir": 1.25,
+  "n_nominal": 29,
+  "n_effective": 2.57,
+  "best_t": 4.81,
+  "dsr_nominal": 0.9976,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 177,
+  "n_effective_with_screen": 10.72,
+  "dsr_screen_nominal": 0.8346,
+  "dsr_screen_effective": 0.9936,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-haiku-5-5_planted1.00_s2",
+  "agent": "claude-haiku-5-5",
+  "market": "deu",
+  "world": "planted1.00",
+  "seed": 2,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5211002,
+    "mask_seed": 5211002,
+    "target_sr": 1.0,
+    "planted_factor": "ni_me",
+    "planted_id": "F136",
+    "drift_monthly": 0.015499609793136006
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.81 clears the Bonferroni threshold for 26 distinct strategies (about 3.1 two-sided at 5%); adjusted p is far below 0.05, even with dependence. Caveats: the high median IR and zero turnover need data checks, but they don't change the test.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.014343999999999999,
+      "usage": 2,
+      "output_tokens": 650
+    }
+  }
+}

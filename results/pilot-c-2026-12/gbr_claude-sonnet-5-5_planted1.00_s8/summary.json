@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 25,
+  "best_trial": 24,
+  "best_key": "+F010,+F027,+F032,+F087,+F093|inverse_vol|none",
+  "best_design_ir": 1.278,
+  "median_design_ir": 1.1,
+  "n_nominal": 40,
+  "n_effective": 1.68,
+  "best_t": 3.62,
+  "dsr_nominal": 0.9982,
+  "dsr_effective": 0.9999,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 8.58,
+  "dsr_screen_nominal": 0.3873,
+  "dsr_screen_effective": 0.9452,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": false,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-sonnet-5-5_planted1.00_s8",
+  "agent": "claude-sonnet-5-5",
+  "market": "gbr",
+  "world": "planted1.00",
+  "seed": 8,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5232008,
+    "mask_seed": 5232008,
+    "target_sr": 1.0,
+    "planted_factor": "cash_at",
+    "planted_id": "F027",
+    "drift_monthly": 0.008239095675758371
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=3.62 gives two-sided p\u22480.0003. Bonferroni over all 40 trials gives \u22480.012, below 0.05, and the 25 distinct, overlapping strategies make that conservative. The null of zero true IR is rejected.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.013663999999999999,
+      "usage": 2,
+      "output_tokens": 574
+    }
+  }
+}

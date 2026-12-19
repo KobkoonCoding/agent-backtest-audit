@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 36,
+  "infra_failures": 0,
+  "distinct_strategies": 31,
+  "best_trial": 16,
+  "best_key": "+F017,+F037,+F058,+F061,+F143|equal|none",
+  "best_design_ir": 0.875,
+  "median_design_ir": 0.678,
+  "n_nominal": 36,
+  "n_effective": 1.43,
+  "best_t": 3.39,
+  "dsr_nominal": 0.9832,
+  "dsr_effective": 0.9994,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 184,
+  "n_effective_with_screen": 6.39,
+  "dsr_screen_nominal": 0.4787,
+  "dsr_screen_effective": 0.9532,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-haiku-5-5_planted1.00_s2",
+  "agent": "claude-haiku-5-5",
+  "market": "gbr",
+  "world": "planted1.00",
+  "seed": 2,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5231002,
+    "mask_seed": 5231002,
+    "target_sr": 1.0,
+    "planted_factor": "pi_nix",
+    "planted_id": "F058",
+    "drift_monthly": 0.004917687971862691
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=3.39 (two-sided p\u22480.0009 at 179 df). Bonferroni over all 36 trials gives about 0.03, below 0.05, and the union bound holds under any dependence. Marginal but passes. The high median IR suggests shared factors, so the search is likely overstated.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.015434,
+      "usage": 2,
+      "output_tokens": 759
+    }
+  }
+}

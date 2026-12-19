@@ -1,0 +1,10 @@
+{
+  "kind": "planted",
+  "label": "planted0.50",
+  "world_seed": 5322001,
+  "mask_seed": 5322001,
+  "target_sr": 0.5,
+  "planted_factor": "be_gr1a",
+  "planted_id": "F112",
+  "drift_monthly": 0.004482224048506111
+}

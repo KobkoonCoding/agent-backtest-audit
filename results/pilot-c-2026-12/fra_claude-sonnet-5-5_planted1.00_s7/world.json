@@ -1,0 +1,10 @@
+{
+  "kind": "planted",
+  "label": "planted1.00",
+  "world_seed": 5222007,
+  "mask_seed": 5222007,
+  "target_sr": 1.0,
+  "planted_factor": "ivol_capm_252d",
+  "planted_id": "F057",
+  "drift_monthly": 0.014683393524358945
+}

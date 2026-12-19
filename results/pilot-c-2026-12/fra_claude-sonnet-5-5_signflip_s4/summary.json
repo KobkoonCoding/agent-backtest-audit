@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 28,
+  "best_trial": 12,
+  "best_key": "+F009,+F026,+F074,+F102,+F120|inverse_vol|none",
+  "best_design_ir": 1.906,
+  "median_design_ir": 1.553,
+  "n_nominal": 40,
+  "n_effective": 1.88,
+  "best_t": 3.89,
+  "dsr_nominal": 0.9871,
+  "dsr_effective": 0.9993,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 11.17,
+  "dsr_screen_nominal": 0.5324,
+  "dsr_screen_effective": 0.9253,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": false,
+  "oos_evaluated": false,
+  "search_id": "fra_claude-sonnet-5-5_signflip_s4",
+  "agent": "claude-sonnet-5-5",
+  "market": "fra",
+  "world": "signflip",
+  "seed": 4,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5122004,
+    "mask_seed": 5122004,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=3.89 over 180 months gives two-sided p\u22481.0e-4. Bonferroni across all 40 trials gives p\u22480.004-0.006, below 0.05. Trials are highly dependent, so this is conservative. The best IR is also close to the median, so selection bias is small.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012084,
+      "usage": 2,
+      "output_tokens": 416
+    }
+  }
+}

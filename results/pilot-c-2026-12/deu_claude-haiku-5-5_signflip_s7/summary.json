@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 34,
+  "infra_failures": 0,
+  "distinct_strategies": 31,
+  "best_trial": 18,
+  "best_key": "+F015,+F023,-F032,-F048,+F119|equal|none",
+  "best_design_ir": 1.577,
+  "median_design_ir": 1.307,
+  "n_nominal": 34,
+  "n_effective": 1.77,
+  "best_t": 4.1,
+  "dsr_nominal": 0.9995,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 182,
+  "n_effective_with_screen": 9.48,
+  "dsr_screen_nominal": 0.5836,
+  "dsr_screen_effective": 0.9886,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-haiku-5-5_signflip_s7",
+  "agent": "claude-haiku-5-5",
+  "market": "deu",
+  "world": "signflip",
+  "seed": 7,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5111007,
+    "mask_seed": 5111007,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.1 gives a single-test two-sided p of about 4e-5. Bonferroni over all 34 trials gives about 1.4e-3, below 0.05. Overlapping strategies mean fewer effective trials, so the conclusion holds. Zero turnover is a caveat, not a blocker.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.013014,
+      "usage": 2,
+      "output_tokens": 517
+    }
+  }
+}

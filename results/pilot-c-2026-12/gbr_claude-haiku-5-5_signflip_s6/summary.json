@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 38,
+  "infra_failures": 0,
+  "distinct_strategies": 36,
+  "best_trial": 9,
+  "best_key": "+F027,+F036,+F048,+F117,+F127|equal|none",
+  "best_design_ir": 1.159,
+  "median_design_ir": 0.949,
+  "n_nominal": 38,
+  "n_effective": 2.0,
+  "best_t": 4.49,
+  "dsr_nominal": 0.9999,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 186,
+  "n_effective_with_screen": 7.8,
+  "dsr_screen_nominal": 0.3898,
+  "dsr_screen_effective": 0.9902,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-haiku-5-5_signflip_s6",
+  "agent": "claude-haiku-5-5",
+  "market": "gbr",
+  "world": "signflip",
+  "seed": 6,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5131006,
+    "mask_seed": 5131006,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.49 (IR 1.159 over 180 months) gives two-sided p\u22487e-6. Bonferroni across all 38 trials, ignoring their overlap, gives p\u22483e-4, well below 0.05. Trials share factors, so effective trials are fewer and the adjustment is conservative. Rejecting zero IR.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012833999999999998,
+      "usage": 2,
+      "output_tokens": 499
+    }
+  }
+}

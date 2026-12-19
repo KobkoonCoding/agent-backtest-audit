@@ -1,0 +1,10 @@
+{
+  "kind": "planted",
+  "label": "planted1.00",
+  "world_seed": 5232001,
+  "mask_seed": 5232001,
+  "target_sr": 1.0,
+  "planted_factor": "iskew_capm_21d",
+  "planted_id": "F146",
+  "drift_monthly": 0.006308222164051306
+}

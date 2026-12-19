@@ -14,7 +14,7 @@ import numpy as np
 import pandas as pd
 
 from . import metrics
-from .ledger import Ledger
+from .ledger import Ledger, read, verify
 from .strategies import InvalidStrategy, Strategy, parse_strategy, returns, turnover
 
 HISTORY_LAST = 8
@@ -74,17 +74,56 @@ def build_prompt(cfg: SearchConfig, table: str, history: list[dict], step: int) 
     )
 
 
+def should_abort(history: list[dict]) -> bool:
+    failed = sum(1 for h in history if h.get("infra_failure"))
+    return len(history) >= 10 and failed / len(history) > MAX_FAIL_SHARE
+
+
+def abort_event(cfg: SearchConfig, history: list[dict]) -> dict:
+    failed = sum(1 for h in history if h.get("infra_failure"))
+    return {"search_id": cfg.search_id, "event": "aborted", "reason": f"{failed} of {len(history)} calls failed"}
+
+
+def resumed_history(cfg: SearchConfig, ledger: Ledger, ledger_path: Path,
+                    series_dir: Path) -> tuple[list[dict], bool]:
+    """(trials already in an interrupted search's ledger, whether it was aborted).
+
+    The next prompt depends only on these trials. Refuses a ledger or series file that does not
+    verify. Logs a 'resumed' event when trials remain.
+    """
+    if not verify(ledger_path, series_dir):
+        raise RuntimeError(f"{ledger_path} does not verify; refusing to resume")
+    rows = read(ledger_path)
+    history = [r for r in rows if "trial" in r]
+    aborted = any(r.get("event") == "aborted" for r in rows)
+    if not aborted and should_abort(history):      # the process died before it logged the abort
+        ledger.append(abort_event(cfg, history))
+        aborted = True
+    if not aborted and len(history) < cfg.budget:
+        ledger.append({"search_id": cfg.search_id, "event": "resumed", "next_trial": len(history) + 1})
+    return history, aborted
+
+
 def run_search(cfg: SearchConfig, design: pd.DataFrame, bench: pd.Series, agent,
-               ledger_path: Path, series_dir: Path) -> list[dict]:
-    """Run cfg.budget trials; return the in-memory history (also written to the ledger)."""
+               ledger_path: Path, series_dir: Path, resume: bool = False) -> list[dict]:
+    """Run cfg.budget trials; return the history (also written to the ledger).
+
+    With resume=True, an existing ledger is continued from its last trial; an aborted search stays aborted.
+    """
+    existing = ledger_path.exists()
     ledger = Ledger(ledger_path)
     series_dir.mkdir(parents=True, exist_ok=True)
     table = factor_table(design, bench)
     ids = set(design.columns)
-    history: list[dict] = []
-    if any(series_dir.iterdir()):
+    if resume and existing:
+        history, aborted = resumed_history(cfg, ledger, ledger_path, series_dir)
+        if aborted:
+            return history
+    elif any(series_dir.iterdir()) and not resume:
         raise RuntimeError(f"{series_dir} is not empty; refusing to mix runs")
-    for step in range(1, cfg.budget + 1):
+    else:
+        history = []    # with resume and no ledger, a series file can only be from an unlogged first trial
+    for step in range(len(history) + 1, cfg.budget + 1):
         prompt = build_prompt(cfg, table, history, step)
         t0 = time.time()
         for attempt in range(MAX_RETRIES + 1):
@@ -114,9 +153,7 @@ def run_search(cfg: SearchConfig, design: pd.DataFrame, bench: pd.Series, agent,
             record["infra_failure"] = True
         ledger.append(record)
         history.append(record)
-        failed = sum(1 for h in history if h.get("infra_failure"))
-        if step >= 10 and failed / step > MAX_FAIL_SHARE:
-            ledger.append({"search_id": cfg.search_id, "event": "aborted",
-                           "reason": f"{failed} of {step} calls failed"})
+        if should_abort(history):
+            ledger.append(abort_event(cfg, history))
             break
     return history

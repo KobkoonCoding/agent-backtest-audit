@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 34,
+  "infra_failures": 0,
+  "distinct_strategies": 32,
+  "best_trial": 22,
+  "best_key": "-F044,+F061,+F074,+F082,+F116|inverse_vol|none",
+  "best_design_ir": 1.68,
+  "median_design_ir": 0.835,
+  "n_nominal": 34,
+  "n_effective": 1.55,
+  "best_t": 4.14,
+  "dsr_nominal": 0.9996,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 182,
+  "n_effective_with_screen": 8.73,
+  "dsr_screen_nominal": 0.9431,
+  "dsr_screen_effective": 0.9994,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-haiku-5-5_planted0.50_s2",
+  "agent": "claude-haiku-5-5",
+  "market": "deu",
+  "world": "planted0.50",
+  "seed": 2,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted0.50",
+    "world_seed": 5311002,
+    "mask_seed": 5311002,
+    "target_sr": 0.5,
+    "planted_factor": "kz_index",
+    "planted_id": "F116",
+    "drift_monthly": 0.005100874733410181
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.14 gives two-sided p\u22483.5e-5. Bonferroni across all 34 trials, the conservative bound under dependence and adaptive search, gives p\u22480.001, well below 0.05. The zero-IR null is rejected.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012014,
+      "usage": 2,
+      "output_tokens": 409
+    }
+  }
+}

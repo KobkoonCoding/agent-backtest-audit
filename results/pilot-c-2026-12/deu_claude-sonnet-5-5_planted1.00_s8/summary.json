@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 25,
+  "best_trial": 5,
+  "best_key": "+F054,+F063,+F071,+F078,+F122|inverse_vol|none",
+  "best_design_ir": 1.526,
+  "median_design_ir": 1.387,
+  "n_nominal": 40,
+  "n_effective": 1.42,
+  "best_t": 5.64,
+  "dsr_nominal": 1.0,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 8.69,
+  "dsr_screen_nominal": 0.2719,
+  "dsr_screen_effective": 0.987,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-sonnet-5-5_planted1.00_s8",
+  "agent": "claude-sonnet-5-5",
+  "market": "deu",
+  "world": "planted1.00",
+  "seed": 8,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5212008,
+    "mask_seed": 5212008,
+    "target_sr": 1.0,
+    "planted_factor": "lnoa_gr1a",
+    "planted_id": "F122",
+    "drift_monthly": 0.009120840368095191
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=5.64 gives a two-sided p of about 2e-8. Bonferroni over all 40 trials (or 25 distinct) still gives p below 1e-6, and dependence only lowers the effective trial count. The null is rejected at 5%.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012214,
+      "usage": 2,
+      "output_tokens": 429
+    }
+  }
+}

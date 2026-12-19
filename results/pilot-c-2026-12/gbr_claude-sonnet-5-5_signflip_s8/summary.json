@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 37,
+  "infra_failures": 0,
+  "distinct_strategies": 27,
+  "best_trial": 12,
+  "best_key": "+F036,+F067,+F111,+F119,+F137|inverse_vol|none",
+  "best_design_ir": 0.592,
+  "median_design_ir": 0.549,
+  "n_nominal": 37,
+  "n_effective": 1.43,
+  "best_t": 2.22,
+  "dsr_nominal": 0.9152,
+  "dsr_effective": 0.9816,
+  "admit_dsr_nominal": false,
+  "admit_dsr_effective": true,
+  "admit_t3": false,
+  "n_with_screen": 185,
+  "n_effective_with_screen": 6.27,
+  "dsr_screen_nominal": 0.2882,
+  "dsr_screen_effective": 0.7987,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": false,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-sonnet-5-5_signflip_s8",
+  "agent": "claude-sonnet-5-5",
+  "market": "gbr",
+  "world": "signflip",
+  "seed": 8,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5132008,
+    "mask_seed": 5132008,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": false,
+    "reason": "Best t=2.22 (single-test two-sided p\u22480.027) does not survive adjustment for 37 trials (27 distinct, adaptively searched). Even with highly correlated trials, an effective count of 2 or more pushes p above 0.05.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012885999999999998,
+      "usage": 2,
+      "output_tokens": 495
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "kind": "planted",
+  "label": "planted1.00",
+  "world_seed": 5231006,
+  "mask_seed": 5231006,
+  "target_sr": 1.0,
+  "planted_factor": "bidaskhl_21d",
+  "planted_id": "F044",
+  "drift_monthly": 0.009431124919458647
+}

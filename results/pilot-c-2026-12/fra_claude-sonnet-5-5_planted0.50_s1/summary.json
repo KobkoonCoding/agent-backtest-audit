@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 32,
+  "best_trial": 31,
+  "best_key": "+F077,+F112,+F116,+F128,+F139|equal|none",
+  "best_design_ir": 1.541,
+  "median_design_ir": 1.377,
+  "n_nominal": 40,
+  "n_effective": 1.51,
+  "best_t": 3.5,
+  "dsr_nominal": 0.9957,
+  "dsr_effective": 0.9998,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 10.96,
+  "dsr_screen_nominal": 0.3651,
+  "dsr_screen_effective": 0.903,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": false,
+  "oos_evaluated": false,
+  "search_id": "fra_claude-sonnet-5-5_planted0.50_s1",
+  "agent": "claude-sonnet-5-5",
+  "market": "fra",
+  "world": "planted0.50",
+  "seed": 1,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted0.50",
+    "world_seed": 5322001,
+    "mask_seed": 5322001,
+    "target_sr": 0.5,
+    "planted_factor": "be_gr1a",
+    "planted_id": "F112",
+    "drift_monthly": 0.004482224048506111
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=3.5 gives a two-sided p of about 0.0006. Bonferroni over 40 trials gives about 0.023, below 0.05, and this is conservative since the trials are highly correlated. Caveat: IR 1.54 over 15 years implies a t near 6, which doesn't match the reported 3.5.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.013704000000000001,
+      "usage": 2,
+      "output_tokens": 586
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 36,
+  "infra_failures": 0,
+  "distinct_strategies": 34,
+  "best_trial": 33,
+  "best_key": "-F019,+F029,+F070,+F115,+F129|equal|none",
+  "best_design_ir": 1.067,
+  "median_design_ir": 0.862,
+  "n_nominal": 36,
+  "n_effective": 2.39,
+  "best_t": 4.05,
+  "dsr_nominal": 0.9948,
+  "dsr_effective": 0.9999,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 184,
+  "n_effective_with_screen": 12.52,
+  "dsr_screen_nominal": 0.49,
+  "dsr_screen_effective": 0.9524,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "fra_claude-haiku-5-5_signflip_s3",
+  "agent": "claude-haiku-5-5",
+  "market": "fra",
+  "world": "signflip",
+  "seed": 3,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5121003,
+    "mask_seed": 5121003,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.05 gives a single-test two-sided p of about 5e-5. Bonferroni across all 36 trials gives about 0.002, below 0.05. Dependence among the trials only lowers the effective trial count, so the correction is conservative and the null is rejected.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012504,
+      "usage": 2,
+      "output_tokens": 466
+    }
+  }
+}

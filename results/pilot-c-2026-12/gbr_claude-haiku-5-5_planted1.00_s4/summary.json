@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 39,
+  "infra_failures": 0,
+  "distinct_strategies": 36,
+  "best_trial": 18,
+  "best_key": "+F086,+F109,+F123,+F127,+F142|inverse_vol|none",
+  "best_design_ir": 1.479,
+  "median_design_ir": 1.015,
+  "n_nominal": 39,
+  "n_effective": 3.73,
+  "best_t": 5.53,
+  "dsr_nominal": 0.9967,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 187,
+  "n_effective_with_screen": 8.89,
+  "dsr_screen_nominal": 0.7161,
+  "dsr_screen_effective": 0.9957,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-haiku-5-5_planted1.00_s4",
+  "agent": "claude-haiku-5-5",
+  "market": "gbr",
+  "world": "planted1.00",
+  "seed": 4,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5231004,
+    "mask_seed": 5231004,
+    "target_sr": 1.0,
+    "planted_factor": "ival_me",
+    "planted_id": "F127",
+    "drift_monthly": 0.010506021179975681
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best trial's t=5.53 far exceeds the Bonferroni/\u0160id\u00e1k critical value (~3.2 for 36-39 trials at 5%), and correlated trials only lower the effective count. The null of zero true IR is rejected after the multiple-testing adjustment.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.011494,
+      "usage": 2,
+      "output_tokens": 357
+    }
+  }
+}

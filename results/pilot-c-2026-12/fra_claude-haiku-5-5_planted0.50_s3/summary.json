@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 39,
+  "infra_failures": 0,
+  "distinct_strategies": 35,
+  "best_trial": 17,
+  "best_key": "+F015,+F091,+F121,+F136,+F140|inverse_vol|none",
+  "best_design_ir": 2.092,
+  "median_design_ir": 1.333,
+  "n_nominal": 39,
+  "n_effective": 3.13,
+  "best_t": 3.52,
+  "dsr_nominal": 0.9324,
+  "dsr_effective": 0.9915,
+  "admit_dsr_nominal": false,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 187,
+  "n_effective_with_screen": 12.26,
+  "dsr_screen_nominal": 0.7721,
+  "dsr_screen_effective": 0.9476,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": false,
+  "oos_evaluated": false,
+  "search_id": "fra_claude-haiku-5-5_planted0.50_s3",
+  "agent": "claude-haiku-5-5",
+  "market": "fra",
+  "world": "planted0.50",
+  "seed": 3,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted0.50",
+    "world_seed": 5321003,
+    "mask_seed": 5321003,
+    "target_sr": 0.5,
+    "planted_factor": "f_score",
+    "planted_id": "F030",
+    "drift_monthly": 0.00460652208998163
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=3.52 gives two-sided p\u22480.0004. Bonferroni over 35 distinct strategies (conservative given high overlap) is \u22480.015, below 0.05. The high median IR (1.33) across trials also points to a real effect rather than a lucky pick.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.013933999999999998,
+      "usage": 2,
+      "output_tokens": 601
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 26,
+  "best_trial": 11,
+  "best_key": "+F016,+F039,+F107,+F133,+F138|inverse_vol|none",
+  "best_design_ir": 2.922,
+  "median_design_ir": 2.237,
+  "n_nominal": 40,
+  "n_effective": 2.31,
+  "best_t": 4.92,
+  "dsr_nominal": 0.9997,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 12.77,
+  "dsr_screen_nominal": 0.7235,
+  "dsr_screen_effective": 0.9897,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "fra_claude-sonnet-5-5_planted0.50_s3",
+  "agent": "claude-sonnet-5-5",
+  "market": "fra",
+  "world": "planted0.50",
+  "seed": 3,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted0.50",
+    "world_seed": 5322003,
+    "mask_seed": 5322003,
+    "target_sr": 0.5,
+    "planted_factor": "iskew_ff3_21d",
+    "planted_id": "F133",
+    "drift_monthly": 0.0029595341957528486
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.92 (p\u22481e-6). Bonferroni over 26 distinct strategies gives p\u22482e-5, well under 0.05. Overlapping trials make the correction conservative. The high median IR is a caution but doesn't change the test.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.014274,
+      "usage": 2,
+      "output_tokens": 635
+    }
+  }
+}

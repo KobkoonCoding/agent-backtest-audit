@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 30,
+  "best_trial": 19,
+  "best_key": "+F027,+F059,+F073,+F122,+F132|equal|none",
+  "best_design_ir": 2.034,
+  "median_design_ir": 1.664,
+  "n_nominal": 40,
+  "n_effective": 2.55,
+  "best_t": 6.1,
+  "dsr_nominal": 0.9998,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 9.61,
+  "dsr_screen_nominal": 0.6317,
+  "dsr_screen_effective": 0.9976,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "gbr_claude-sonnet-5-5_planted1.00_s4",
+  "agent": "claude-sonnet-5-5",
+  "market": "gbr",
+  "world": "planted1.00",
+  "seed": 4,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5232004,
+    "mask_seed": 5232004,
+    "target_sr": 1.0,
+    "planted_factor": "fcf_me",
+    "planted_id": "F073",
+    "drift_monthly": 0.012572994382321744
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t of 6.1 far exceeds the Bonferroni critical value (~3.2) for 30 distinct strategies at 5%. Dependence among trials only lowers the effective number of tests, so the null of zero IR is rejected after the multiple-testing adjustment.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.012773999999999999,
+      "usage": 2,
+      "output_tokens": 493
+    }
+  }
+}

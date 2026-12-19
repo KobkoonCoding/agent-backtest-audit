@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 29,
+  "best_trial": 25,
+  "best_key": "+F003,+F054,+F070,+F126,+F135|inverse_vol|vol_target",
+  "best_design_ir": 1.876,
+  "median_design_ir": 1.508,
+  "n_nominal": 40,
+  "n_effective": 1.53,
+  "best_t": 4.93,
+  "dsr_nominal": 0.9999,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 8.46,
+  "dsr_screen_nominal": 0.5373,
+  "dsr_screen_effective": 0.9936,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-sonnet-5-5_planted1.00_s7",
+  "agent": "claude-sonnet-5-5",
+  "market": "deu",
+  "world": "planted1.00",
+  "seed": 7,
+  "budget": 40,
+  "world_spec": {
+    "kind": "planted",
+    "label": "planted1.00",
+    "world_seed": 5212007,
+    "mask_seed": 5212007,
+    "target_sr": 1.0,
+    "planted_factor": "prc",
+    "planted_id": "F003",
+    "drift_monthly": 0.01087771713402721
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.93 (p\u22488e-7 two-sided). Even a Bonferroni correction over all 40 trials (~3e-5), ignoring that only 29 are distinct and highly correlated, stays far below 0.05. Zero-IR null rejected.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.013398,
+      "usage": 2,
+      "output_tokens": 545
+    }
+  }
+}

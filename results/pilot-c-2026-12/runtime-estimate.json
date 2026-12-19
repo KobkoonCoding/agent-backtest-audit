@@ -1,0 +1,27 @@
+{
+ "pilot_b": {
+  "claude-haiku-5-5": {
+   "searches": 10,
+   "median_agent_seconds": 380.6,
+   "median_wall_seconds": 399.37,
+   "median_cost_usd": 0.086,
+   "max_agent_seconds": 419.8,
+   "max_wall_seconds": 857.712,
+   "max_cost_usd": 0.088
+  },
+  "claude-sonnet-5-5": {
+   "searches": 10,
+   "median_agent_seconds": 220.4,
+   "median_wall_seconds": 228.93,
+   "median_cost_usd": 1.426,
+   "max_agent_seconds": 246.0,
+   "max_wall_seconds": 510.935,
+   "max_cost_usd": 1.428
+  }
+ },
+ "workers": 3,
+ "searches_per_model": 60,
+ "projected_hours_at_median": 3.49,
+ "projected_hours_if_every_search_as_slow_as_the_slowest": 7.6,
+ "projected_cli_cost_usd": 90.72
+}

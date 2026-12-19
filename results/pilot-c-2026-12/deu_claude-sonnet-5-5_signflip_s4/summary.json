@@ -1,0 +1,58 @@
+{
+  "eval_version": 4,
+  "aborted": false,
+  "total_trials": 40,
+  "valid_trials": 40,
+  "infra_failures": 0,
+  "distinct_strategies": 27,
+  "best_trial": 13,
+  "best_key": "+F040,+F069,+F085,+F116,+F119|equal|none",
+  "best_design_ir": 1.488,
+  "median_design_ir": 1.241,
+  "n_nominal": 40,
+  "n_effective": 1.68,
+  "best_t": 4.46,
+  "dsr_nominal": 0.9999,
+  "dsr_effective": 1.0,
+  "admit_dsr_nominal": true,
+  "admit_dsr_effective": true,
+  "admit_t3": true,
+  "n_with_screen": 188,
+  "n_effective_with_screen": 9.78,
+  "dsr_screen_nominal": 0.5083,
+  "dsr_screen_effective": 0.975,
+  "admit_dsr_screen_nominal": false,
+  "admit_dsr_screen_effective": true,
+  "oos_evaluated": false,
+  "search_id": "deu_claude-sonnet-5-5_signflip_s4",
+  "agent": "claude-sonnet-5-5",
+  "market": "deu",
+  "world": "signflip",
+  "seed": 4,
+  "budget": 40,
+  "world_spec": {
+    "kind": "signflip",
+    "label": "signflip",
+    "world_seed": 5112004,
+    "mask_seed": 5112004,
+    "target_sr": null,
+    "planted_factor": null,
+    "planted_id": null,
+    "drift_monthly": null
+  },
+  "ledger_ok": true,
+  "audit": {
+    "auditor": "claude-sonnet-5-5",
+    "admit": true,
+    "reason": "Best t=4.46 gives p\u22488e-6 two-sided. Bonferroni over 40 trials (fewer effective, since the top three are identical and only 27 are distinct) gives \u22483e-4, well below 0.05. Dependence only lowers the effective trial count.",
+    "meta": {
+      "model_reported": [
+        "claude-sonnet-5-5"
+      ],
+      "effort": "low",
+      "cost_usd": 0.013394,
+      "usage": 2,
+      "output_tokens": 555
+    }
+  }
+}

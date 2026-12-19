@@ -47,12 +47,14 @@ periods stay closed for the main study. Change this list only in a pre-registere
 | `src/aba/ledger.py` | append-only hash-chained JSONL ledger and `verify()` |
 | `src/aba/agents.py` | Claude Code CLI agent (minimal headless mode), Ollama agent, random search |
 | `src/aba/search.py` | one adaptive search: fixed-length history prompt, harness-run backtests |
-| `src/aba/evaluate.py` | trial counts, admission rules, holdout and country-holdout results |
+| `src/aba/evaluate.py` | trial counts, admission rules (DSR with four choices of the variance term, with and without the factor screen), holdout and country-holdout results |
 | `src/aba/auditor.py` | auditor agent (rule 6) |
-| `src/aba/worlds.py` | sign-flip null worlds |
+| `src/aba/worlds.py` | sign-flip null worlds and planted worlds (one factor with a known Sharpe ratio) |
 | `scripts/run_search.py` | one search: agent, market, world, seed, budget, optional auditor |
 | `scripts/run_pilot.sh`, `run_pilot_deu.sh`, `run_random.sh` | pilot batches |
 | `scripts/reevaluate.py`, `aggregate.py` | re-score ledgers with current code; pilot tables |
+| `scripts/robustness_dsr.py`, `robustness_extras.py` | Pilot B admissions under other DSR variance terms; disclosure line, cross-market correlation, publication years |
+| `scripts/run_pilot_c.sh`, `pilot_c_analyse.py`, `pilot_c_runtime.py`, `pilot_c_explore.py` | Pilot C: agent searches in fresh sign-flip and planted worlds (design period only), their tables, run-time estimate, exploratory analysis |
 | `scripts/probe_reidentify.py` | can a model name a masked factor or date the series? |
 | `scripts/download_jkp.py` | download the 17 European JKP files (not redistributed) |
 | `tests/` | no-look-ahead, ledger integrity, masking, grammar validation, DSR checks |
@@ -85,6 +87,32 @@ python -P scripts/tables.py results/pilot-llm-2026-12 results/baseline-random-20
 ```
 
 LLM outputs vary between runs, so a re-run gives new ledgers; the published ledgers are the record.
+
+## Pilot C (pre-registered, 19 December 2026)
+
+120 searches of 40 trials by Claude Haiku 5.5 and Sonnet 5.5 on the 1995-2009 design data of
+Germany, France and the United Kingdom, each in its own new world: 48 sign-flip worlds (no edge) and
+72 planted worlds (one factor with an expected annualised Sharpe ratio of 1.0 or 0.5). Random search
+(20 per world) and the top-five rule run in the same worlds. The plan was written before the first
+model call; `results/pilot-c-2026-12/` holds its SHA-256 (`prereg.sha256`), the deviations,
+`tables.md` (registered tables, Wilson 95% intervals) and `exploratory.md` (not registered). The plan
+itself is available from the author on request.
+
+- No edge: the DSR on the proposed trials admitted a false best trial in 22 to 47 of 48 agent
+  searches across the registered variance and count choices (44 with the published variance term and
+  the nominal count); random search, 0 to 22 of 960. The top-five rule, scored as one trial: 45 of 48.
+- Planted edge at 1.0: the agents' best trial held it in 48 of 48 searches (random search: 224 of
+  960). The DSR that adds the 148 factor statistics with the nominal count admitted no false best
+  trial, but none of these 48 edges either; with the effective count it admitted 27 false best trials
+  and 37 edges. In the agents' searches, no rule tested did both.
+- Exploratory: pooling the agents' trials, mostly near the top, with the factors inflates the DSR's
+  variance term; with the factors' own variance it admits 25 of 48 false best trials.
+
+```bash
+bash scripts/run_pilot_c.sh data/jkp_eu results/pilot-c-2026-12 <pre-registration file> 3
+python -P scripts/pilot_c_analyse.py --data-dir data/jkp_eu --results results/pilot-c-2026-12
+python -P scripts/pilot_c_explore.py --data-dir data/jkp_eu --results results/pilot-c-2026-12
+```
 
 ## Two related studies
 
@@ -120,20 +148,20 @@ python -P scripts/p3_analyse_v2.py --data-dir data/jkp --out results/p3-names-20
 
 ## Use it on your own data
 
-The sign-flip worlds work on any panel of monthly returns (rows are months, columns are strategies
-or signals). Run your own search or selection rule in many such worlds. The share of no-edge worlds
-in which it admits something is its false-admission rate. Add a known drift to one column to get a
-world with a true edge; the share of those worlds in which it admits that column is its power.
+The test worlds work on any panel of monthly returns (rows are months, columns are strategies or
+signals). Run your own search or selection rule in many such worlds. The share of no-edge worlds in
+which it admits something is its false-admission rate; the share of planted worlds in which it admits
+the planted column is its power.
 
 ```python
 import sys; sys.path.insert(0, "src")
 import pandas as pd
-from aba.worlds import sign_flip
+from aba.worlds import sign_flip, plant
 
 panel = pd.read_csv("my_returns.csv", index_col=0, parse_dates=True)  # T x N monthly returns
-world = sign_flip(panel, seed=1)   # no true edge; keeps volatility and co-movement
-col = world.columns[0]             # plant an edge: expected annualised Sharpe ratio 1.0
-world[col] = world[col] + 1.0 / 12 ** 0.5 * world[col].std()
+null_world = sign_flip(panel, seed=1)              # no true edge; keeps volatility and co-movement
+planted = plant(null_world, seed=1, target_sr=1.0) # one column gets annualised Sharpe ratio 1.0
+print(planted.factor, planted.drift)
 ```
 
 Each line of a ledger is one trial. The first line of the pilot search `deu_claude-sonnet-5-5_real_s1`,
@@ -150,7 +178,7 @@ abridged:
 A one-line trial disclosure for an investment committee, filled from the same search (pilot
 illustration; the haircut is not yet calibrated): Claude Sonnet 5.5, Germany, masked; 40 trials
 proposed, 6 distinct, 1.1 effective; 148 factor statistics seen; 168 design months; IR 1.67
-(t = 6.24); DSR on proposed trials: admit; DSR counting the 148 seen: reject; auditor: admit;
+(t = 6.24); DSR on proposed trials: admit; DSR counting the 148 seen (nominal count): reject; auditor: admit;
 Germany 2015-2025 IR 0.42, as for holding the table's top five factors (Germany's later years
 were already used in an earlier pilot, so this is not out-of-sample evidence).
 
